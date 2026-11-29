@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <store>
-  <created_at>2026-11-29 04:22</created_at>
+  <created_at>2026-11-29 14:42</created_at>
   <products>
     <product>
       <uid>91</uid>
@@ -1225,23 +1225,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Organizator Cabluri Baseus Peas, Negru ACWDJ-01</description>
-    </product>
-    <product>
-      <uid>286131</uid>
-      <name>Memorie Externa USB-A SanDisk Cruzer Blade, 128Gb SDCZ50-128G-B35</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-carduri-memorii-usb/memorie-externa-usb-a-sandisk-cruzer-blade-128gb-sdcz50-128g-b35</link>
-      <image>https://img.gsmnet.ro/600x600/products/151416/memorie-externa-sandisk-pendrive-1-1562148425.jpg</image>
-      <price>49.59</price>
-      <price_with_vat>49.59</price_with_vat>
-      <vat>24.00</vat>
-      <category>Carduri de memorie</category>
-      <manufacturer>SanDisk</manufacturer>
-      <mpn>SDCZ50-128G-B35</mpn>
-      <ean>619659125905</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Memorie Externa USB-A SanDisk Cruzer Blade, 128Gb SDCZ50-128G-B35</description>
     </product>
     <product>
       <uid>286295</uid>
@@ -3165,23 +3148,6 @@
       <description>Display cu Touchscreen Samsung Galaxy A20s A207, cu Rama, Negru, Service Pack GH81-17774A</description>
     </product>
     <product>
-      <uid>299670</uid>
-      <name>Cablu Incarcare USB-A - Lightning / microUSB / USB-C MaXlife MXUC-02 Magnetic 3in1, 18W, 1m, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/cablu-incarcare-usb-a-lightning-microusb-usb-c-maxlife-mxuc-02-magnetic-3in1-18w-1m-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/163182/cablu-incarcare-usb--1-1598272842.jpg</image>
-      <price>13.63</price>
-      <price_with_vat>13.63</price_with_vat>
-      <vat>24.00</vat>
-      <category>Adaptoare și conectori pentru cabluri de rețea</category>
-      <manufacturer>MaXlife</manufacturer>
-      <mpn>299670</mpn>
-      <ean>5900495828750</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Cablu Incarcare USB-A - Lightning / microUSB / USB-C MaXlife MXUC-02 Magnetic 3in1, 18W, 1m, Negru</description>
-    </product>
-    <product>
       <uid>299721</uid>
       <name>Surubelnita UGREEN CM372, 38in1</name>
       <link>https://www.gsmnet.ro/aparatura-instrumente-service-surubelnite/surubelnita-ugreen-cm372-38in1</link>
@@ -3503,23 +3469,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Incarcator Retea Wireless Samsung Trio, 9W, 1A, Negru EP-P6300TBEGEU</description>
-    </product>
-    <product>
-      <uid>300664</uid>
-      <name>Incarcator Retea Wireless Samsung Trio, 9W, 1A, Alb EP-P6300TWEGEU</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-incarcatoare/incarcator-retea-wireless-samsung-trio-9w-1a-alb-ep-p6300twegeu</link>
-      <image>https://img.gsmnet.ro/600x600/products/164160/incarcator-retea-wireless-samsung-1-1603115806.jpg</image>
-      <price>97.95</price>
-      <price_with_vat>97.95</price_with_vat>
-      <vat>24.00</vat>
-      <category>Incarcatoare Telefoane</category>
-      <manufacturer>Samsung</manufacturer>
-      <mpn>EP-P6300TWEGEU</mpn>
-      <ean>8806090706219</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Incarcator Retea Wireless Samsung Trio, 9W, 1A, Alb EP-P6300TWEGEU</description>
     </product>
     <product>
       <uid>300696</uid>
@@ -5186,23 +5135,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Cablu Incarcare USB-A - Lightning / microUSB / USB-C Baseus Tungsten Gold 3in1, 18W, 1.5m, Negru CAMLTWJ-01</description>
-    </product>
-    <product>
-      <uid>307540</uid>
-      <name>Adaptor Audio USB-C - USB-C / 3.5mm Baseus L41, Negru CATL41-01</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/adaptor-audio-usb-c-usb-c-3-5mm-baseus-l41-negru-catl41-01</link>
-      <image>https://img.gsmnet.ro/600x600/products/170054/adaptor-audio-usb-type-c-1-1621861512.jpg</image>
-      <price>19.83</price>
-      <price_with_vat>19.83</price_with_vat>
-      <vat>24.00</vat>
-      <category>Adaptoare și conectori pentru cabluri de rețea</category>
-      <manufacturer>Baseus</manufacturer>
-      <mpn>CATL41-01</mpn>
-      <ean>6953156282278</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Adaptor Audio USB-C - USB-C / 3.5mm Baseus L41, Negru CATL41-01</description>
     </product>
     <product>
       <uid>307675</uid>
@@ -22902,23 +22834,6 @@
       <description>Husa pentru Honor X50, OEM, Matt, Neagra</description>
     </product>
     <product>
-      <uid>328104</uid>
-      <name>Display cu Touchscreen Samsung Galaxy A34 A346, Service Pack GH82-31235A</name>
-      <link>https://www.gsmnet.ro/piese-componente-display-cu-touchscreen/display-cu-touchscreen-samsung-galaxy-a34-a346-service-pack-gh82-31235a</link>
-      <image>https://img.gsmnet.ro/600x600/products/190219/display-cu-touchscreen-samsung-1-1710757844.jpg</image>
-      <price>104.15</price>
-      <price_with_vat>104.15</price_with_vat>
-      <vat>24.00</vat>
-      <category>Piese de schimb diverse pentru telefoane mobile</category>
-      <manufacturer>Samsung</manufacturer>
-      <mpn>GH82-31135A</mpn>
-      <ean>0641956271054</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Display cu Touchscreen Samsung Galaxy A34 A346, Service Pack GH82-31235A</description>
-    </product>
-    <product>
       <uid>328151</uid>
       <name>Display cu Touchscreen Xiaomi Poco C40, cu Rama, Negru (Power Black), Service Pack 560001C3QP00</name>
       <link>https://www.gsmnet.ro/piese-componente-display-cu-touchscreen/display-cu-touchscreen-xiaomi-poco-c40-cu-rama-negru-power-black-service-pack-560001c3qp00</link>
@@ -28580,23 +28495,6 @@
       <description>Compresor Auto Baseus Energy Source CRCQB02-0A</description>
     </product>
     <product>
-      <uid>332217</uid>
-      <name>Adaptor OTG USB-C - USB-A Baseus Ingenuity, Negru ZJJQ000001</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/adaptor-otg-usb-c-usb-a-baseus-ingenuity-negru-zjjq000001</link>
-      <image>https://img.gsmnet.ro/600x600/products/194342/adaptor-otg-usb-a-4-1716287154.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Adaptoare și conectori pentru cabluri de rețea</category>
-      <manufacturer>Baseus</manufacturer>
-      <mpn>ZJJQ000001</mpn>
-      <ean>6932172605643</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Adaptor OTG USB-C - USB-A Baseus Ingenuity, Negru ZJJQ000001</description>
-    </product>
-    <product>
       <uid>332218</uid>
       <name>Placa cu Conector Incarcare - Microfon Xiaomi Redmi 10 2022, Service Pack 560002K19S00</name>
       <link>https://www.gsmnet.ro/piese-componente-conectori-incarcare/placa-cu-conector-incarcare-microfon-xiaomi-redmi-10-2022-service-pack-560002k19s00</link>
@@ -33544,23 +33442,6 @@
       <description>Capac Baterie Motorola Edge 50 Fusion, Albastru (Marshmallow Blue), Service Pack 5S58C24638</description>
     </product>
     <product>
-      <uid>333841</uid>
-      <name>Capac Baterie Motorola Edge 50 Fusion, Albastru (Forest Blue), Service Pack 5S58C24636</name>
-      <link>https://www.gsmnet.ro/piese-componente-capace-baterie/capac-baterie-motorola-edge-50-fusion-albastru-forest-blue-service-pack-5s58c24636</link>
-      <image>https://img.gsmnet.ro/600x600/products/195966/capac-baterie-motorola-edge-1-1731399721.jpg</image>
-      <price>39.67</price>
-      <price_with_vat>39.67</price_with_vat>
-      <vat>24.00</vat>
-      <category>Piese de schimb diverse pentru telefoane mobile</category>
-      <manufacturer>Motorola</manufacturer>
-      <mpn>5S58C24636</mpn>
-      <ean>0641956265107</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Capac Baterie Motorola Edge 50 Fusion, Albastru (Forest Blue), Service Pack 5S58C24636</description>
-    </product>
-    <product>
       <uid>333845</uid>
       <name>Placa cu Conector Incarcare Motorola Edge 50 Fusion, Service Pack 5P68C24640</name>
       <link>https://www.gsmnet.ro/piese-componente-conectori-incarcare/placa-cu-conector-incarcare-motorola-edge-50-fusion-service-pack-5p68c24640</link>
@@ -35480,23 +35361,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Display cu Touchscreen Honor X5 Plus / X6a, cu Rama si Acumulator, Negru, Service Pack 0235AJLY</description>
-    </product>
-    <product>
-      <uid>334552</uid>
-      <name>Folie de protectie Camera Spate HOFI CAM PRO+ pentru Apple iPhone 16 Pro Max / 16 Pro, Sticla Securizata, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-camera-spate-hofi-cam-pro-plus-pentru-apple-iphone-16-pro-max-16-pro-sticla-securizata-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/196677/folie-de-protectie-camera-2-1726565025.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>HOFI</manufacturer>
-      <mpn>334552</mpn>
-      <ean>5906302310999</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Camera Spate HOFI CAM PRO+ pentru Apple iPhone 16 Pro Max / 16 Pro, Sticla Securizata, Neagra</description>
     </product>
     <product>
       <uid>334562</uid>
@@ -40716,23 +40580,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Curea Tech-Protect Silicone pentru Apple Watch 41mm / 40mm / 38mm Series, Bej</description>
-    </product>
-    <product>
-      <uid>336357</uid>
-      <name>Hub USB-C Tech-Protect V6, 1 x USB-A - 1 x USB-C - 1 x HDMI - 1 x Jack 3.5mm, Gri</name>
-      <link>https://www.gsmnet.ro/accesorii-pc-laptop-hub-uri/hub-usb-c-tech-protect-v6-1-x-usb-a-1-x-usb-c-1-x-hdmi-1-x-jack-3-5mm-gri</link>
-      <image>https://img.gsmnet.ro/600x600/products/198482/hub-usb-c-tech-protect-v6-1-1732281684.jpg</image>
-      <price>35.95</price>
-      <price_with_vat>35.95</price_with_vat>
-      <vat>24.00</vat>
-      <category>Hub USB</category>
-      <manufacturer>Tech-Protect</manufacturer>
-      <mpn>336357</mpn>
-      <ean>9490713931585</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Hub USB-C Tech-Protect V6, 1 x USB-A - 1 x USB-C - 1 x HDMI - 1 x Jack 3.5mm, Gri</description>
     </product>
     <product>
       <uid>336364</uid>
@@ -53007,23 +52854,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Acumulator pentru Motorola Moto G50 4G / Defy (2021) / G30 / E7 Power / G10, JK50</description>
-    </product>
-    <product>
-      <uid>339322</uid>
-      <name>Acumulator pentru Motorola Edge 30 Ultra, NF45</name>
-      <link>https://www.gsmnet.ro/piese-componente-acumulatori/acumulator-pentru-motorola-edge-30-ultra-nf45</link>
-      <image>https://img.gsmnet.ro/600x600/products/201476/acumulator-pentru-motorola-edge-1-1742810073.jpg</image>
-      <price>34.71</price>
-      <price_with_vat>34.71</price_with_vat>
-      <vat>24.00</vat>
-      <category>Piese de schimb diverse pentru telefoane mobile</category>
-      <manufacturer>Aftermarket</manufacturer>
-      <mpn>339322</mpn>
-      <ean>0641956267057</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Acumulator pentru Motorola Edge 30 Ultra, NF45</description>
     </product>
     <product>
       <uid>339323</uid>
@@ -71981,23 +71811,6 @@
       <description>Husa pentru Apple iPhone 15, Techsuit, CamShield, Neagra</description>
     </product>
     <product>
-      <uid>343549</uid>
-      <name>Husa pentru Apple iPhone 15, Techsuit, Marble, Verde</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-15-techsuit-marble-verde</link>
-      <image>https://img.gsmnet.ro/600x600/products/205656/husa-pentru-apple-iphone-15-techsuit-marble-verde-175101903838.jpg</image>
-      <price>6.19</price>
-      <price_with_vat>6.19</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>343549</mpn>
-      <ean>5949419065765</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Apple iPhone 15, Techsuit, Marble, Verde</description>
-    </product>
-    <product>
       <uid>343551</uid>
       <name>Husa pentru Apple iPhone 15, Techsuit, Marble, Gri</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-15-techsuit-marble-gri</link>
@@ -75619,23 +75432,6 @@
       <description>Husa pentru Apple iPhone 16 Pro, Techsuit, Clear, Transparenta</description>
     </product>
     <product>
-      <uid>344185</uid>
-      <name>Husa pentru Apple iPhone 16 Pro, Techsuit, Shockproof Clear Big Lens Hole, Transparenta</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-16-pro-techsuit-shockproof-clear-big-lens-hole-transparenta</link>
-      <image>https://img.gsmnet.ro/600x600/products/206292/husa-pentru-apple-iphone-16-pro-techsuit-shockproof-clear-big-lens-hole-transparenta-1751022520385.jpg</image>
-      <price>9.91</price>
-      <price_with_vat>9.91</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>344185</mpn>
-      <ean>5949419188044</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Apple iPhone 16 Pro, Techsuit, Shockproof Clear Big Lens Hole, Transparenta</description>
-    </product>
-    <product>
       <uid>344188</uid>
       <name>Husa pentru Apple iPhone 16 Pro, Techsuit, CamShield, Roz</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-16-pro-techsuit-camshield-roz</link>
@@ -76603,23 +76399,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Apple iPhone 16 Pro Max, Techsuit, Hybrid Armor, Neagra</description>
-    </product>
-    <product>
-      <uid>344327</uid>
-      <name>Husa MagSafe pentru Apple iPhone 16 Pro Max, Techsuit, Luxury Crystal, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-16-pro-max-techsuit-luxury-crystal-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/206434/husa-magsafe-pentru-apple-iphone-16-pro-max-techsuit-luxury-crystal-neagra-1751023528183.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>344327</mpn>
-      <ean>5949419222007</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Apple iPhone 16 Pro Max, Techsuit, Luxury Crystal, Neagra</description>
     </product>
     <product>
       <uid>344328</uid>
@@ -79697,23 +79476,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Honor 400 Lite, Techsuit, SoftFlex, Roz Inchis</description>
-    </product>
-    <product>
-      <uid>344884</uid>
-      <name>Husa pentru Honor 400 Lite, Techsuit, SoftFlex, Mov</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-honor-400-lite-techsuit-softflex-mov</link>
-      <image>https://img.gsmnet.ro/600x600/products/206991/husa-pentru-honor-400-lite-techsuit-softflex-mov-1751026296242.jpg</image>
-      <price>11.15</price>
-      <price_with_vat>11.15</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>344884</mpn>
-      <ean>5949419284562</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Honor 400 Lite, Techsuit, SoftFlex, Mov</description>
     </product>
     <product>
       <uid>344885</uid>
@@ -90171,23 +89933,6 @@
       <description>Husa pentru Nothing CMF Phone 1, Techsuit, Magskin Book, Neagra</description>
     </product>
     <product>
-      <uid>346824</uid>
-      <name>Husa pentru Nothing CMF Phone 1, Techsuit, Safe Wallet Plus, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-nothing-cmf-phone-1-techsuit-safe-wallet-plus-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/208931/husa-pentru-nothing-cmf-phone-1-techsuit-safe-wallet-plus-neagra-1751631361853.jpg</image>
-      <price>13.63</price>
-      <price_with_vat>13.63</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>346824</mpn>
-      <ean>5949419224629</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Nothing CMF Phone 1, Techsuit, Safe Wallet Plus, Neagra</description>
-    </product>
-    <product>
       <uid>346825</uid>
       <name>Husa pentru Nothing CMF Phone 1, Techsuit, Safe Wallet Plus, Verde</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-nothing-cmf-phone-1-techsuit-safe-wallet-plus-verde</link>
@@ -97957,40 +97702,6 @@
       <description>Husa pentru Realme C63 / C61, Techsuit, Carbonite FiberShell, Neagra</description>
     </product>
     <product>
-      <uid>347934</uid>
-      <name>Husa pentru Realme C63 / C61, Techsuit, Carbonite FiberShell, Rosie</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-realme-c63-c61-techsuit-carbonite-fibershell-rosie</link>
-      <image>https://img.gsmnet.ro/600x600/products/210041/husa-pentru-realme-c63-c61-techsuit-carbonite-fibershell-rosie-1751634716604.jpg</image>
-      <price>9.91</price>
-      <price_with_vat>9.91</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>347934</mpn>
-      <ean>5949419226111</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Realme C63 / C61, Techsuit, Carbonite FiberShell, Rosie</description>
-    </product>
-    <product>
-      <uid>347935</uid>
-      <name>Husa pentru Realme C63 / C61, Techsuit, Carbonite FiberShell, Neagra Bleu</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-realme-c63-c61-techsuit-carbonite-fibershell-neagra-bleu</link>
-      <image>https://img.gsmnet.ro/600x600/products/210042/husa-pentru-realme-c63-c61-techsuit-carbonite-fibershell-bleu-1751634718689.jpg</image>
-      <price>9.91</price>
-      <price_with_vat>9.91</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>347935</mpn>
-      <ean>5949419226104</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Realme C63 / C61, Techsuit, Carbonite FiberShell, Neagra Bleu</description>
-    </product>
-    <product>
       <uid>347936</uid>
       <name>Husa pentru Realme C63 / C61, Techsuit, Carbonite FiberShell, Neagra Gri</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-realme-c63-c61-techsuit-carbonite-fibershell-neagra-gri</link>
@@ -99640,23 +99351,6 @@
       <description>Husa pentru Samsung Galaxy A13 A135, Techsuit, ColorVerse 360, Neagra</description>
     </product>
     <product>
-      <uid>348168</uid>
-      <name>Husa pentru Samsung Galaxy A13 A135, Techsuit, ColorVerse 360, Roz</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a13-a135-techsuit-colorverse-360-roz</link>
-      <image>https://img.gsmnet.ro/600x600/products/210275/husa-pentru-samsung-galaxy-a13-a135-techsuit-colorverse-360-roz-1751635438172.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>348168</mpn>
-      <ean>5949419228924</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy A13 A135, Techsuit, ColorVerse 360, Roz</description>
-    </product>
-    <product>
       <uid>348169</uid>
       <name>Husa pentru Samsung Galaxy A13 A135, Techsuit, ColorVerse 360, Albastra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a13-a135-techsuit-colorverse-360-albastra</link>
@@ -101236,23 +100930,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Samsung Galaxy A16 5G A166 / A16 4G A165, Techsuit, Glinth, Neagra</description>
-    </product>
-    <product>
-      <uid>348364</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy A16 5G A166 / A16 4G A165, Techsuit, SoftFlex, Verde Deschis</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-a16-5g-a166-a16-4g-a165-techsuit-softflex-verde-deschis</link>
-      <image>https://img.gsmnet.ro/600x600/products/210471/husa-magsafe-pentru-samsung-galaxy-a16-5g-a166-a16-4g-a165-techsuit-softflex-verde-1751636039961.jpg</image>
-      <price>12.39</price>
-      <price_with_vat>12.39</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>348364</mpn>
-      <ean>5949419231245</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy A16 5G A166 / A16 4G A165, Techsuit, SoftFlex, Verde Deschis</description>
     </product>
     <product>
       <uid>348365</uid>
@@ -104364,23 +104041,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Samsung Galaxy A50s A507 / A30s A307 / A50 A505, Techsuit, Carbon, Neagra</description>
-    </product>
-    <product>
-      <uid>348816</uid>
-      <name>Husa pentru Samsung Galaxy A50s A507 / A30s A307 / A50 A505, Techsuit, CamShield, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a50s-a507-a30s-a307-a50-a505-techsuit-camshield-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/210923/husa-pentru-samsung-galaxy-a50s-a507-a30s-a307-a50-a505-techsuit-camshield-neagra-1751637449773.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>348816</mpn>
-      <ean>5949419272590</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy A50s A507 / A30s A307 / A50 A505, Techsuit, CamShield, Neagra</description>
     </product>
     <product>
       <uid>348817</uid>
@@ -107783,23 +107443,6 @@
       <description>Husa pentru Samsung Galaxy S10 G973, Techsuit, eFold, Neagra</description>
     </product>
     <product>
-      <uid>349239</uid>
-      <name>Husa pentru Samsung Galaxy S10 G973, Techsuit, Carbon, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-s10-g973-techsuit-carbon-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/211346/husa-pentru-samsung-galaxy-s10-g973-techsuit-carbon-neagra-1751873866920.jpg</image>
-      <price>12.39</price>
-      <price_with_vat>12.39</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>349239</mpn>
-      <ean>5949419062375</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy S10 G973, Techsuit, Carbon, Neagra</description>
-    </product>
-    <product>
       <uid>349240</uid>
       <name>Husa pentru Samsung Galaxy S10 Lite G770, Techsuit, Carbon, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-s10-lite-g770-techsuit-carbon-neagra</link>
@@ -108036,23 +107679,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Samsung Galaxy S20 FE 2022 G781 / S20 FE 5G G781 / S20 FE G780, Techsuit, SoftFlex, Neagra</description>
-    </product>
-    <product>
-      <uid>349262</uid>
-      <name>Husa pentru Samsung Galaxy S20 FE 2022 G781 / S20 FE 5G G781 / S20 FE G780, Techsuit, Hybrid Armor, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-s20-fe-2022-g781-s20-fe-5g-g781-s20-fe-g780-techsuit-hybrid-armor-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/211369/husa-pentru-samsung-galaxy-s20-fe-5g-g781-s20-fe-g780-techsuit-hybrid-armor-neagra-1751873947656.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>349262</mpn>
-      <ean>5949419056121</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy S20 FE 2022 G781 / S20 FE 5G G781 / S20 FE G780, Techsuit, Hybrid Armor, Neagra</description>
     </product>
     <product>
       <uid>349263</uid>
@@ -111266,23 +110892,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Samsung Galaxy S23 S911, Techsuit, Luxury Crystal, Aurie</description>
-    </product>
-    <product>
-      <uid>349692</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy S23 S911, Techsuit, Luxury Crystal, Verde Inchis</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-s23-s911-techsuit-luxury-crystal-verde-inchis</link>
-      <image>https://img.gsmnet.ro/600x600/products/211799/husa-magsafe-pentru-samsung-galaxy-s23-s911-techsuit-luxury-crystal-verde-inchis-1751875300534.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>349692</mpn>
-      <ean>5949419135635</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy S23 S911, Techsuit, Luxury Crystal, Verde Inchis</description>
     </product>
     <product>
       <uid>349693</uid>
@@ -122029,23 +121638,6 @@
       <description>Husa pentru Xiaomi Poco M6 4G / Redmi 13, Techsuit, Magic Shield, Neagra</description>
     </product>
     <product>
-      <uid>351502</uid>
-      <name>Husa pentru Xiaomi Poco M6 4G / Redmi 13, Techsuit, CamShield, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-xiaomi-poco-m6-4g-redmi-13-techsuit-camshield-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/213609/husa-pentru-xiaomi-poco-m6-4g-redmi-13-techsuit-camshield-neagra-1751962464512.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>351502</mpn>
-      <ean>5949419199958</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Xiaomi Poco M6 4G / Redmi 13, Techsuit, CamShield, Neagra</description>
-    </product>
-    <product>
       <uid>351513</uid>
       <name>Husa pentru Xiaomi Poco M6 4G / Redmi 13, Techsuit, ColorVerse 360, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-xiaomi-poco-m6-4g-redmi-13-techsuit-colorverse-360-neagra</link>
@@ -123217,23 +122809,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Xiaomi Redmi 12 5G / 12, Techsuit, CamShield, Neagra</description>
-    </product>
-    <product>
-      <uid>351736</uid>
-      <name>Husa pentru Xiaomi Redmi 12 5G / 12, Techsuit, Carbon, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-xiaomi-redmi-12-5g-12-techsuit-carbon-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/213843/husa-pentru-xiaomi-redmi-12-5g-note-12-4g-techsuit-carbon-neagra-175196341978.jpg</image>
-      <price>12.39</price>
-      <price_with_vat>12.39</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>351736</mpn>
-      <ean>5949419072541</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Xiaomi Redmi 12 5G / 12, Techsuit, Carbon, Neagra</description>
     </product>
     <product>
       <uid>351738</uid>
@@ -128523,23 +128098,6 @@
       <description>Husa Techsuit Silicone pentru Samsung Galaxy Buds3 FE / Buds3 Pro / Buds3, Roz</description>
     </product>
     <product>
-      <uid>352472</uid>
-      <name>Husa Techsuit Silicone pentru Apple AirPods 4 / AirPods 5, Roz Deschis</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/husa-techsuit-silicone-pentru-apple-airpods-4-airpods-5-roz-deschis</link>
-      <image>https://img.gsmnet.ro/600x600/products/214579/husa-techsuit-silicone-case-pentru-apple-airpods-4-roz-deschis-1751970103264.jpg</image>
-      <price>11.15</price>
-      <price_with_vat>11.15</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>352472</mpn>
-      <ean>5949419250765</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa Techsuit Silicone pentru Apple AirPods 4 / AirPods 5, Roz Deschis</description>
-    </product>
-    <product>
       <uid>352473</uid>
       <name>Husa Techsuit Defense360 Pro pentru Apple Watch Ultra Series, Transparenta</name>
       <link>https://www.gsmnet.ro/wearables-accesorii-wearables/husa-techsuit-defense360-pro-pentru-apple-watch-ultra-series-transparenta</link>
@@ -129456,23 +129014,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Display cu Touchscreen MP compatibil cu Apple iPhone 13 Pro, cu Rama, Versiune Soft OLED FHD 120Hz IC Movable, Negru</description>
-    </product>
-    <product>
-      <uid>352547</uid>
-      <name>Husa Techsuit Silicone pentru Apple AirPods 4 / AirPods 5, Roz Inchis</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/husa-techsuit-silicone-pentru-apple-airpods-4-airpods-5-roz-inchis</link>
-      <image>https://img.gsmnet.ro/600x600/products/214654/husa-techsuit-silicone-case-pentru-apple-airpods-4-roz-inchis-1751970105310.jpg</image>
-      <price>11.15</price>
-      <price_with_vat>11.15</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>352547</mpn>
-      <ean>5949419250659</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa Techsuit Silicone pentru Apple AirPods 4 / AirPods 5, Roz Inchis</description>
     </product>
     <product>
       <uid>352548</uid>
@@ -136088,23 +135629,6 @@
       <description>Husa MagSafe pentru Samsung Galaxy A35 5G A356, Techsuit, HaloFrost II, Verde</description>
     </product>
     <product>
-      <uid>353222</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy A35 5G A356, Techsuit, HaloFrost II, Bleumarin</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-a35-5g-a356-techsuit-halofrost-ii-bleumarin</link>
-      <image>https://img.gsmnet.ro/600x600/products/215329/husa-magsafe-pentru-samsung-galaxy-a35-5g-a356-techsuit-halofrost-ii-bleumarin-1752152079453.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>353222</mpn>
-      <ean>5949419296596</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy A35 5G A356, Techsuit, HaloFrost II, Bleumarin</description>
-    </product>
-    <product>
       <uid>353223</uid>
       <name>Husa MagSafe pentru Samsung Galaxy A35 5G A356, Techsuit, HaloFrost II, Mov</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-a35-5g-a356-techsuit-halofrost-ii-mov</link>
@@ -136324,23 +135848,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Samsung Galaxy S25 Ultra S938, Techsuit, HaloFrost II, Neagra</description>
-    </product>
-    <product>
-      <uid>353245</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy S25 Ultra S938, Techsuit, HaloFrost II, Verde</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-s25-ultra-s938-techsuit-halofrost-ii-verde</link>
-      <image>https://img.gsmnet.ro/600x600/products/215352/husa-magsafe-pentru-samsung-galaxy-s25-ultra-s938-techsuit-halofrost-ii-verde-1752152163465.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>353245</mpn>
-      <ean>5949419296367</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy S25 Ultra S938, Techsuit, HaloFrost II, Verde</description>
     </product>
     <product>
       <uid>353246</uid>
@@ -136919,23 +136426,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Motorola Edge 60 Fusion / Edge 60, Techsuit, HaloFrost II, Neagra</description>
-    </product>
-    <product>
-      <uid>353293</uid>
-      <name>Husa MagSafe pentru Motorola Edge 60 Fusion / Edge 60, Techsuit, HaloFrost II, Verde</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-motorola-edge-60-fusion-edge-60-techsuit-halofrost-ii-verde</link>
-      <image>https://img.gsmnet.ro/600x600/products/215400/husa-magsafe-pentru-motorola-edge-60-fusion-edge-60-techsuit-halofrost-ii-verde-1752152330316.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>353293</mpn>
-      <ean>5949419295520</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Motorola Edge 60 Fusion / Edge 60, Techsuit, HaloFrost II, Verde</description>
     </product>
     <product>
       <uid>353294</uid>
@@ -139913,23 +139403,6 @@
       <description>Handsfree Bluetooth Anker SoundCore AeroFit 2, TWS, Negru A3874G11</description>
     </product>
     <product>
-      <uid>353626</uid>
-      <name>Incarcator Retea Wireless Anker MagGo 3in1, 25W, 1.67A, Negru B25M3311</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-incarcatoare/incarcator-retea-wireless-anker-maggo-3in1-25w-1-67a-negru-b25m3311</link>
-      <image>https://img.gsmnet.ro/600x600/products/215733/incarcator-retea-wireless-anker-1-1752573119.jpg</image>
-      <price>156.23</price>
-      <price_with_vat>156.23</price_with_vat>
-      <vat>24.00</vat>
-      <category>Incarcatoare Telefoane</category>
-      <manufacturer>Anker</manufacturer>
-      <mpn>B25M3311</mpn>
-      <ean>194644173050</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Incarcator Retea Wireless Anker MagGo 3in1, 25W, 1.67A, Negru B25M3311</description>
-    </product>
-    <product>
       <uid>353627</uid>
       <name>Display cu Touchscreen HMD Arc, cu Rama, Negru, Service Pack HGS010DQA2SK1</name>
       <link>https://www.gsmnet.ro/piese-componente-display-cu-touchscreen/display-cu-touchscreen-hmd-arc-cu-rama-negru-service-pack-hgs010dqa2sk1</link>
@@ -141900,23 +141373,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Capac Baterie Motorola Moto G34, Negru (Charcoal Black), Service Pack 5S58C23738</description>
-    </product>
-    <product>
-      <uid>353892</uid>
-      <name>Adeziv Acumulator Motorola Edge 60 Pro, Service Pack SD78E60949</name>
-      <link>https://www.gsmnet.ro/piese-componente-suruburi-adezivi/adeziv-acumulator-motorola-edge-60-pro-service-pack-sd78e60949</link>
-      <image>https://img.gsmnet.ro/600x600/products/215999/adeziv-acumulator-motorola-edge-1-1755772300.jpg</image>
-      <price>7.43</price>
-      <price_with_vat>7.43</price_with_vat>
-      <vat>24.00</vat>
-      <category>Piese de schimb diverse pentru telefoane mobile</category>
-      <manufacturer>Motorola</manufacturer>
-      <mpn>SD78E60949</mpn>
-      <ean>0660982728608</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Adeziv Acumulator Motorola Edge 60 Pro, Service Pack SD78E60949</description>
     </product>
     <product>
       <uid>353894</uid>
@@ -145181,23 +144637,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Apple iPhone 17 Pro, Techsuit, CamShield, Verde</description>
-    </product>
-    <product>
-      <uid>354283</uid>
-      <name>Husa pentru Apple iPhone 17 Pro Max, Techsuit, CamShield, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-17-pro-max-techsuit-camshield-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/216393/husa-pentru-apple-iphone-17-pro-max-techsuit-camshield-neagra-1753650294853.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>354283</mpn>
-      <ean>5949419291157</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Apple iPhone 17 Pro Max, Techsuit, CamShield, Neagra</description>
     </product>
     <product>
       <uid>354284</uid>
@@ -149091,23 +148530,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Samsung Galaxy A06 A065, Techsuit, SmartMag Book, Mov</description>
-    </product>
-    <product>
-      <uid>354784</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy A16 5G A166 / A16 4G A165, Techsuit, SmartMag Book, Maro</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-a16-5g-a166-a16-4g-a165-techsuit-smartmag-book-maro</link>
-      <image>https://img.gsmnet.ro/600x600/products/216896/husa-magsafe-pentru-samsung-galaxy-a16-5g-a166-a16-4g-a165-techsuit-smartmag-book-maro-1753689759253.jpg</image>
-      <price>21.07</price>
-      <price_with_vat>21.07</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>354784</mpn>
-      <ean>5949419304819</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy A16 5G A166 / A16 4G A165, Techsuit, SmartMag Book, Maro</description>
     </product>
     <product>
       <uid>354800</uid>
@@ -153632,23 +153054,6 @@
       <description>Husa MagSafe pentru Samsung Galaxy A36 A366, Techsuit, CandyCase, Albastra</description>
     </product>
     <product>
-      <uid>355155</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy A36 A366, Techsuit, CandyCase, Mov</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-a36-a366-techsuit-candycase-mov</link>
-      <image>https://img.gsmnet.ro/600x600/products/217269/husa-magsafe-pentru-samsung-galaxy-a36-a366-techsuit-candycase-mov-1753691916258.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>355155</mpn>
-      <ean>5949419312227</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy A36 A366, Techsuit, CandyCase, Mov</description>
-    </product>
-    <product>
       <uid>355156</uid>
       <name>Husa MagSafe pentru Samsung Galaxy A26 A266, Techsuit, CandyCase, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-a26-a266-techsuit-candycase-neagra</link>
@@ -156267,23 +155672,6 @@
       <description>Husa pentru Honor 400 Pro, Techsuit, CamShield, Aurie</description>
     </product>
     <product>
-      <uid>355386</uid>
-      <name>Husa pentru Motorola Moto G15 / G15 Power, Techsuit, CamShield, Aurie</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-motorola-moto-g15-g15-power-techsuit-camshield-aurie</link>
-      <image>https://img.gsmnet.ro/600x600/products/217500/husa-pentru-motorola-moto-g15-g15-power-techsuit-camshield-aurie-1753692777880.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>355386</mpn>
-      <ean>5949419314634</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Motorola Moto G15 / G15 Power, Techsuit, CamShield, Aurie</description>
-    </product>
-    <product>
       <uid>355397</uid>
       <name>Husa pentru Oppo Reno13 FS 5G / Reno13 F 4G / Reno13 F, Techsuit, CamShield, Aurie</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-oppo-reno13-fs-5g-reno13-f-4g-reno13-f-techsuit-camshield-aurie</link>
@@ -157744,23 +157132,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Honor 400 Pro, Techsuit, FlipCraft, Mov</description>
-    </product>
-    <product>
-      <uid>355693</uid>
-      <name>Husa pentru Honor 400, Techsuit, CamShield, Verde</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-honor-400-techsuit-camshield-verde</link>
-      <image>https://img.gsmnet.ro/600x600/products/217809/husa-pentru-honor-400-techsuit-camshield-verde-1753694659818.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>355693</mpn>
-      <ean>5949419318083</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Honor 400, Techsuit, CamShield, Verde</description>
     </product>
     <product>
       <uid>355694</uid>
@@ -160209,23 +159580,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Folie de protectie Camera Spate Anank Guard pentru Apple iPhone 16 Plus / 16, Sticla Securizata, Neagra</description>
-    </product>
-    <product>
-      <uid>355942</uid>
-      <name>Folie de protectie Camera Spate Anank Guard pentru Apple iPhone 16 Pro Max / 16 Pro, Sticla Securizata, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-camera-spate-anank-guard-pentru-apple-iphone-16-pro-max-16-pro-sticla-securizata-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/218058/folie-de-protectie-camera-spate-anank-guard-pentru-apple-iphone-16-pro-max-16-pro-sticla-securizata-neagra-1754127305231.jpg</image>
-      <price>13.63</price>
-      <price_with_vat>13.63</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>Anank</manufacturer>
-      <mpn>355942</mpn>
-      <ean>6975593905220</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Camera Spate Anank Guard pentru Apple iPhone 16 Pro Max / 16 Pro, Sticla Securizata, Neagra</description>
     </product>
     <product>
       <uid>355946</uid>
@@ -173420,23 +172774,6 @@
       <description>Folie de protectie Ecran Privacy Techsuit TitanGlass CrystalHD pentru Samsung Galaxy S25 S931 / S24 S921, Sticla Securizata, Full Glue, Set 2 bucati</description>
     </product>
     <product>
-      <uid>357365</uid>
-      <name>Folie de protectie Ecran Techsuit TitanGlass CrystalHD pentru Samsung Galaxy S25 S931 / S24 S921, Sticla Securizata, Full Glue, Set 2 bucati</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-ecran-techsuit-titanglass-crystalhd-pentru-samsung-galaxy-s25-s931-s24-s921-sticla-securizata-full-glue-set-2-bucati</link>
-      <image>https://img.gsmnet.ro/600x600/products/219481/folie-de-protectie-ecran-techsuit-titanglass-crystalhd-fingerprint-unlock-pentru-samsung-galaxy-s25-s931-s24-s921-sticla-securizata-full-glue-set-2-bucati-1754130710665.jpg</image>
-      <price>19.83</price>
-      <price_with_vat>19.83</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>357365</mpn>
-      <ean>5949419293410</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Ecran Techsuit TitanGlass CrystalHD pentru Samsung Galaxy S25 S931 / S24 S921, Sticla Securizata, Full Glue, Set 2 bucati</description>
-    </product>
-    <product>
       <uid>357366</uid>
       <name>Folie de protectie Camera Spate Techsuit pentru Apple iPhone 17e / 16e, Sticla Securizata, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-camera-spate-techsuit-pentru-apple-iphone-17e-16e-sticla-securizata-neagra</link>
@@ -177260,23 +176597,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Folie Protectie Smart Protection Premium Classic pentru Google Pixel Watch 3 41mm, Set 4 bucati, Plastic</description>
-    </product>
-    <product>
-      <uid>357719</uid>
-      <name>Folie Protectie Smart Protection Premium Classic pentru Apple Watch Series 10 42mm, Set 4 bucati, Plastic</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/folie-protectie-smart-protection-premium-classic-pentru-apple-watch-series-10-42mm-set-4-bucati-plastic</link>
-      <image>https://img.gsmnet.ro/600x600/products/219835/folie-protectie-smart-protection-premium-classic-pentru-apple-watch-10-42mm-series-set-4-bucati-plastic-1754248970572.jpg</image>
-      <price>21.07</price>
-      <price_with_vat>21.07</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>Smart Protection</manufacturer>
-      <mpn>357719</mpn>
-      <ean>5949419276994</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie Protectie Smart Protection Premium Classic pentru Apple Watch Series 10 42mm, Set 4 bucati, Plastic</description>
     </product>
     <product>
       <uid>357720</uid>
@@ -186085,23 +185405,6 @@
       <description>Capac Baterie Honor Magic V5, Negru, Service Pack 0235AQDQ</description>
     </product>
     <product>
-      <uid>358663</uid>
-      <name>Capac Baterie Honor Magic V5, Auriu (Dawn Gold), Service Pack 0235AQDS</name>
-      <link>https://www.gsmnet.ro/piese-componente-capace-baterie/capac-baterie-honor-magic-v5-auriu-dawn-gold-service-pack-0235aqds</link>
-      <image>https://img.gsmnet.ro/600x600/products/220775/capac-baterie-honor-magic-1-1784111639.jpg</image>
-      <price>162.43</price>
-      <price_with_vat>162.43</price_with_vat>
-      <vat>24.00</vat>
-      <category>Piese de schimb diverse pentru telefoane mobile</category>
-      <manufacturer>Honor</manufacturer>
-      <mpn>0235ARDC</mpn>
-      <ean>0660982737280</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Capac Baterie Honor Magic V5, Auriu (Dawn Gold), Service Pack 0235AQDS</description>
-    </product>
-    <product>
       <uid>358665</uid>
       <name>Display cu Touchscreen Honor Magic V5, cu Rama, Sub Inner, Alb (Ivory White), Service Pack 0235AQBV</name>
       <link>https://www.gsmnet.ro/piese-componente-display-cu-touchscreen/display-cu-touchscreen-honor-magic-v5-cu-rama-sub-inner-alb-ivory-white-service-pack-0235aqbv</link>
@@ -190029,23 +189332,6 @@
       <description>Folie de protectie Ecran ESR Corning UltraFit pentru Apple 17 Pro Max, Sticla Securizata, Full Glue, Set 3 bucati, Neagra</description>
     </product>
     <product>
-      <uid>359113</uid>
-      <name>Folie de protectie Ecran Torras GlassGo Install Master pentru Apple iPhone 17 Pro, Sticla Securizata, Full Glue</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-ecran-torras-glassgo-install-master-pentru-apple-iphone-17-pro-sticla-securizata-full-glue</link>
-      <image>https://img.gsmnet.ro/600x600/products/221225/folie-de-protectie-ecran-clear-torras-glassgo-install-master-pentru-apple-iphone-17-pro-sticla-securizata-1756904520879.jpg</image>
-      <price>52.07</price>
-      <price_with_vat>52.07</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>Torras</manufacturer>
-      <mpn>359113</mpn>
-      <ean>6938075680091</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Ecran Torras GlassGo Install Master pentru Apple iPhone 17 Pro, Sticla Securizata, Full Glue</description>
-    </product>
-    <product>
       <uid>359115</uid>
       <name>Folie de protectie Ecran Torras GlassGo Install Master pentru Apple iPhone 17 Air, Sticla Securizata, Full Glue</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-ecran-torras-glassgo-install-master-pentru-apple-iphone-17-air-sticla-securizata-full-glue</link>
@@ -193004,23 +192290,6 @@
       <description>Husa pentru Apple iPhone 17 Air, 3MK, Armor, Transparenta</description>
     </product>
     <product>
-      <uid>359436</uid>
-      <name>Husa pentru Apple iPhone 17 Pro Max, 3MK, Armor, Transparenta</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-17-pro-max-3mk-armor-transparenta</link>
-      <image>https://img.gsmnet.ro/600x600/products/221548/husa-pentru-apple-iphone-17-pro-max-3mk-armor-transparenta-1757586662306.jpg</image>
-      <price>21.07</price>
-      <price_with_vat>21.07</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>3MK</manufacturer>
-      <mpn>359436</mpn>
-      <ean>5903108665025</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Apple iPhone 17 Pro Max, 3MK, Armor, Transparenta</description>
-    </product>
-    <product>
       <uid>359438</uid>
       <name>Husa MagSafe pentru Apple iPhone 17 Air, 3MK, Armor MagCase, Transparenta</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-17-air-3mk-armor-magcase-transparenta</link>
@@ -195399,23 +194668,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Apple iPhone 17, Torras, Ostand R Fitness, Transparenta</description>
-    </product>
-    <product>
-      <uid>359630</uid>
-      <name>Husa MagSafe pentru Apple iPhone 17 Air, Torras, Ostand R Fitness, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-17-air-torras-ostand-r-fitness-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/221742/husa-magsafe-pentru-apple-iphone-17-air-torras-ostand-r-fitness-neagra-1757586004884.jpg</image>
-      <price>64.47</price>
-      <price_with_vat>64.47</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Torras</manufacturer>
-      <mpn>359630</mpn>
-      <ean>6938075662394</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Apple iPhone 17 Air, Torras, Ostand R Fitness, Neagra</description>
     </product>
     <product>
       <uid>359631</uid>
@@ -197832,23 +197084,6 @@
       <description>Husa MagSafe pentru Apple iPhone 17, Guess, Grained Gold Ring, Neagra</description>
     </product>
     <product>
-      <uid>359941</uid>
-      <name>Husa pentru Apple iPhone 17, Guess, 4G Classic, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-17-guess-4g-classic-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/222053/husa-pentru-apple-iphone-17-guess-4g-classic-neagra-1757925956695.jpg</image>
-      <price>43.39</price>
-      <price_with_vat>43.39</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Guess</manufacturer>
-      <mpn>359941</mpn>
-      <ean>3666339556181</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Apple iPhone 17, Guess, 4G Classic, Neagra</description>
-    </product>
-    <product>
       <uid>359943</uid>
       <name>Husa MagSafe pentru Apple iPhone 17, Guess, 4G Classic Logo, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-17-guess-4g-classic-logo-neagra</link>
@@ -199853,23 +199088,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Folie de protectie Ecran Mata Anank 5X Reinforced pentru Apple iPhone 17 Pro, Sticla Securizata, Full Glue, 2.5D, Neagra</description>
-    </product>
-    <product>
-      <uid>360190</uid>
-      <name>Folie de protectie Ecran Anank 10X Reinforced CG pentru Apple 17 Pro Max, Sticla Securizata, Full Glue, 2.5D, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-ecran-anank-10x-reinforced-cg-pentru-apple-17-pro-max-sticla-securizata-full-glue-2-5d-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/222302/folie-de-protectie-ecran-anank-10x-reinforced-cg-pentru-apple-iphone-17-pro-max-sticla-securizata-full-glue-2-5d-neagra-1757927369595.jpg</image>
-      <price>27.27</price>
-      <price_with_vat>27.27</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>Anank</manufacturer>
-      <mpn>360190</mpn>
-      <ean>6975593907279</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Ecran Anank 10X Reinforced CG pentru Apple 17 Pro Max, Sticla Securizata, Full Glue, 2.5D, Neagra</description>
     </product>
     <product>
       <uid>360204</uid>
@@ -211789,23 +211007,6 @@
       <description>Husa MagSafe pentru Samsung Galaxy A18 5G A186 / A18 4G A185 / F17 / M17 / A17 4G A175, Techsuit, Luxury Glitter, Verde Inchis</description>
     </product>
     <product>
-      <uid>361942</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy A18 5G A186 / A18 4G A185 / F17 / M17 / A17 4G A175, Techsuit, Luxury Glitter, Mov Inchis</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-a18-5g-a186-a18-4g-a185-f17-m17-a17-4g-a175-techsuit-luxury-glitter-mov-inchis</link>
-      <image>https://img.gsmnet.ro/600x600/products/224054/husa-magsafe-pentru-samsung-galaxy-a17-4g-a17-5g-techsuit-luxury-glitter-mov-inchis-1759397923448.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>361942</mpn>
-      <ean>5949419332805</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy A18 5G A186 / A18 4G A185 / F17 / M17 / A17 4G A175, Techsuit, Luxury Glitter, Mov Inchis</description>
-    </product>
-    <product>
       <uid>361943</uid>
       <name>Husa MagSafe pentru Samsung Galaxy A18 5G A186 / A18 4G A185 / F17 / M17 / A17 4G A175, Techsuit, Luxury Glitter, Aurie</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-a18-5g-a186-a18-4g-a185-f17-m17-a17-4g-a175-techsuit-luxury-glitter-aurie</link>
@@ -222482,23 +221683,6 @@
       <description>Husa pentru Apple iPhone 16, Spigen, Ultra Hybrid, Transparenta Satinata ACS08199</description>
     </product>
     <product>
-      <uid>364680</uid>
-      <name>Husa pentru Apple iPhone 17e / 16e, Guess, 4G Big Logo, Maro</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-17e-16e-guess-4g-big-logo-maro</link>
-      <image>https://img.gsmnet.ro/600x600/products/226792/husa-pentru-apple-iphone-16e-guess-4g-big-logo-maro-1759781058274.jpg</image>
-      <price>50.83</price>
-      <price_with_vat>50.83</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Guess</manufacturer>
-      <mpn>364680</mpn>
-      <ean>3666339453626</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Apple iPhone 17e / 16e, Guess, 4G Big Logo, Maro</description>
-    </product>
-    <product>
       <uid>364683</uid>
       <name>Husa pentru Apple iPhone 17e / 16e, Guess, 4G Grained Big and Classic Logo, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-17e-16e-guess-4g-grained-big-and-classic-logo-neagra</link>
@@ -226424,23 +225608,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa ESR Pulse pentru Apple AirPods 4 / AirPods 5, Neagra</description>
-    </product>
-    <product>
-      <uid>365435</uid>
-      <name>Husa ESR Pulse pentru Apple AirPods 4 / AirPods 5, Verde</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/husa-esr-pulse-pentru-apple-airpods-4-airpods-5-verde</link>
-      <image>https://img.gsmnet.ro/600x600/products/227547/husa-esr-pulse-pentru-apple-airpods-4-verde-1759932968166.jpg</image>
-      <price>37.19</price>
-      <price_with_vat>37.19</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>ESR</manufacturer>
-      <mpn>365435</mpn>
-      <ean>4894240229026</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa ESR Pulse pentru Apple AirPods 4 / AirPods 5, Verde</description>
     </product>
     <product>
       <uid>365436</uid>
@@ -232172,23 +231339,6 @@
       <description>Lavaliera Techsuit LW4, Lightning, Set 2 bucati, Neagra</description>
     </product>
     <product>
-      <uid>366282</uid>
-      <name>Lavaliera Techsuit LW4, USB-C, Set 2 bucati, Neagra</name>
-      <link>https://www.gsmnet.ro/gadgeturi-utile/lavaliera-techsuit-lw4-usb-c-set-2-bucati-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/228394/lavaliera-techsuit-lw4-usb-c-set-2-bucati-neagra-1760393305830.jpg</image>
-      <price>42.15</price>
-      <price_with_vat>42.15</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse gadgeturi</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>366282</mpn>
-      <ean>5949419188877</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Lavaliera Techsuit LW4, USB-C, Set 2 bucati, Neagra</description>
-    </product>
-    <product>
       <uid>366337</uid>
       <name>Manusi De Iarna Tactile Dama Techsuit ST0011, Marime 17cm, Roz</name>
       <link>https://www.gsmnet.ro/gadgeturi-utile/manusi-de-iarna-tactile-dama-techsuit-st0011-marime-17cm-roz</link>
@@ -234756,23 +233906,6 @@
       <description>Ochelari De Calculator Dama Techsuit F8551-C7, Anti-Blue Light, Gri</description>
     </product>
     <product>
-      <uid>366599</uid>
-      <name>Ochelari De Calculator Dama Techsuit F93308, Anti-Blue Light, Negri</name>
-      <link>https://www.gsmnet.ro/gadgeturi-utile/ochelari-de-calculator-dama-techsuit-f93308-anti-blue-light-negri</link>
-      <image>https://img.gsmnet.ro/600x600/products/228711/ochelari-de-calculator-dama-techsuit-f93308-anti-blue-light-negrii-1760394639193.jpg</image>
-      <price>21.07</price>
-      <price_with_vat>21.07</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse gadgeturi</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>366599</mpn>
-      <ean>5949419031180</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Ochelari De Calculator Dama Techsuit F93308, Anti-Blue Light, Negri</description>
-    </product>
-    <product>
       <uid>366601</uid>
       <name>Ochelari De Calculator Dama Techsuit F95597-C13, Anti-Blue Light, Crem Maro</name>
       <link>https://www.gsmnet.ro/gadgeturi-utile/ochelari-de-calculator-dama-techsuit-f95597-c13-anti-blue-light-crem-maro</link>
@@ -237187,23 +236320,6 @@
       <description>Display cu Touchscreen Oppo Reno14 FS 5G / Reno14 F, cu Rama, Albastru (Opal Blue), Service Pack 621029000593</description>
     </product>
     <product>
-      <uid>366845</uid>
-      <name>Display cu Touchscreen Oppo Reno14 FS 5G / Reno14 F, cu Rama, Verde (Luminous Green), Service Pack 621029000594</name>
-      <link>https://www.gsmnet.ro/piese-componente-display-cu-touchscreen/display-cu-touchscreen-oppo-reno14-fs-5g-reno14-f-cu-rama-verde-luminous-green-service-pack-621029000594</link>
-      <image>https://img.gsmnet.ro/600x600/products/228957/display-cu-touchscreen-oppo-1-1768492422.jpg</image>
-      <price>162.43</price>
-      <price_with_vat>162.43</price_with_vat>
-      <vat>24.00</vat>
-      <category>Piese de schimb diverse pentru telefoane mobile</category>
-      <manufacturer>Oppo</manufacturer>
-      <mpn>621029000594</mpn>
-      <ean>0660982744769</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Display cu Touchscreen Oppo Reno14 FS 5G / Reno14 F, cu Rama, Verde (Luminous Green), Service Pack 621029000594</description>
-    </product>
-    <product>
       <uid>366846</uid>
       <name>Display cu Touchscreen Oppo Reno14, cu Rama, Verde (Forest Green), Service Pack 621029000602</name>
       <link>https://www.gsmnet.ro/piese-componente-display-cu-touchscreen/display-cu-touchscreen-oppo-reno14-cu-rama-verde-forest-green-service-pack-621029000602</link>
@@ -237610,23 +236726,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Google Pixel 10 Pro / 10, Techsuit, ArmorMag, Albastra</description>
-    </product>
-    <product>
-      <uid>366907</uid>
-      <name>Husa MagSafe pentru Motorola Moto G86 Power, Techsuit, ArmorMag, Albastra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-motorola-moto-g86-power-techsuit-armormag-albastra</link>
-      <image>https://img.gsmnet.ro/600x600/products/229019/husa-pentru-motorola-moto-g86-power-techsuit-armormag-albastra-1760527546889.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>366907</mpn>
-      <ean>5949419335219</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Motorola Moto G86 Power, Techsuit, ArmorMag, Albastra</description>
     </product>
     <product>
       <uid>366910</uid>
@@ -239208,23 +238307,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa Ringke Slim pentru Apple Watch Series 10 / 11 42mm, Set 2 bucati, Neagra Mata / Transparenta</description>
-    </product>
-    <product>
-      <uid>367030</uid>
-      <name>Husa Ringke Onyx Magnetic Apple AirPods Pro 3, Bronz</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/husa-ringke-onyx-magnetic-apple-airpods-pro-3-bronz</link>
-      <image>https://img.gsmnet.ro/600x600/products/229142/husa-ringke-onyx-apple-airpods-3-bronz-1760527952441.jpg</image>
-      <price>32.23</price>
-      <price_with_vat>32.23</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>Ringke</manufacturer>
-      <mpn>367030</mpn>
-      <ean>8800293859383</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa Ringke Onyx Magnetic Apple AirPods Pro 3, Bronz</description>
     </product>
     <product>
       <uid>367031</uid>
@@ -240823,23 +239905,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Apple iPhone 17 Air, Karl Lagerfeld, Karl &amp; Choupette Pins, Roz</description>
-    </product>
-    <product>
-      <uid>367294</uid>
-      <name>Husa MagSafe pentru Apple iPhone 17, Karl Lagerfeld, Karl &amp; Choupette Pins, Roz</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-17-karl-lagerfeld-karl-choupette-pins-roz</link>
-      <image>https://img.gsmnet.ro/600x600/products/229406/husa-magsafe-pentru-apple-iphone-17-karl-lagerfeld-karl-choupette-pins-roz-1761031399564.jpg</image>
-      <price>52.07</price>
-      <price_with_vat>52.07</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Karl Lagerfeld</manufacturer>
-      <mpn>367294</mpn>
-      <ean>3666339495459</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Apple iPhone 17, Karl Lagerfeld, Karl &amp; Choupette Pins, Roz</description>
     </product>
     <product>
       <uid>367296</uid>
@@ -245704,23 +244769,6 @@
       <description>Curea Techsuit W026 pentru Samsung Galaxy Watch / Huawei Watch Series, 20mm, Gri</description>
     </product>
     <product>
-      <uid>368003</uid>
-      <name>Curea Techsuit W026 pentru Samsung Galaxy Watch / Huawei Watch Series, 20mm, Neagra</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/curea-techsuit-w026-pentru-samsung-galaxy-watch-huawei-watch-series-20mm-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/230123/curea-techsuit-w026-pentru-samsung-galaxy-watch-huawei-watch-series-20mm-neagra-1761254763190.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>368003</mpn>
-      <ean>5949419010437</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Curea Techsuit W026 pentru Samsung Galaxy Watch / Huawei Watch Series, 20mm, Neagra</description>
-    </product>
-    <product>
       <uid>368004</uid>
       <name>Curea Techsuit W026 pentru Samsung Galaxy Watch / Huawei Watch Series, 20mm, Portocalie</name>
       <link>https://www.gsmnet.ro/wearables-accesorii-wearables/curea-techsuit-w026-pentru-samsung-galaxy-watch-huawei-watch-series-20mm-portocalie</link>
@@ -247251,23 +246299,6 @@
       <description>Curea Techsuit W053 pentru Huawei Watch / Xiaomi Watch Series, 22mm, Kaki</description>
     </product>
     <product>
-      <uid>368145</uid>
-      <name>Curea Techsuit W053 pentru Samsung Galaxy Watch / Huawei Watch Series, 20mm, Alba</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/curea-techsuit-w053-pentru-samsung-galaxy-watch-huawei-watch-series-20mm-alba</link>
-      <image>https://img.gsmnet.ro/600x600/products/230265/curea-techsuit-w053-pentru-samsung-galaxy-watch-huawei-watch-series-20mm-alba-1761255101963.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>368145</mpn>
-      <ean>5949419164857</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Curea Techsuit W053 pentru Samsung Galaxy Watch / Huawei Watch Series, 20mm, Alba</description>
-    </product>
-    <product>
       <uid>368146</uid>
       <name>Curea Techsuit W053 pentru Samsung Galaxy Watch / Huawei Watch Series, 20mm, Albastra Inchis</name>
       <link>https://www.gsmnet.ro/wearables-accesorii-wearables/curea-techsuit-w053-pentru-samsung-galaxy-watch-huawei-watch-series-20mm-albastra-inchis</link>
@@ -247912,23 +246943,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Curea Techsuit W060 pentru Garmin Watch Fenix / Forerunner Series, 22mm, Neagra</description>
-    </product>
-    <product>
-      <uid>368220</uid>
-      <name>Curea Techsuit W060 pentru Garmin Watch Fenix / Forerunner Series, 22mm, Portocalie</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/curea-techsuit-w060-pentru-garmin-watch-fenix-forerunner-series-22mm-portocalie</link>
-      <image>https://img.gsmnet.ro/600x600/products/230340/curea-techsuit-w060-pentru-garmin-watch-fenix-forerunner-series-22mm-portocalie-1761255277130.jpg</image>
-      <price>18.59</price>
-      <price_with_vat>18.59</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>368220</mpn>
-      <ean>5949419220713</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Curea Techsuit W060 pentru Garmin Watch Fenix / Forerunner Series, 22mm, Portocalie</description>
     </product>
     <product>
       <uid>368221</uid>
@@ -249442,23 +248456,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Curea Techsuit W074 pentru Samsung Galaxy Watch / Huawei Watch Series, 22mm, Bej Portocalie</description>
-    </product>
-    <product>
-      <uid>368333</uid>
-      <name>Curea Techsuit W074 pentru Samsung Galaxy Watch / Huawei Watch Series, 22mm, Neagra Portocalie</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/curea-techsuit-w074-pentru-samsung-galaxy-watch-huawei-watch-series-22mm-neagra-portocalie</link>
-      <image>https://img.gsmnet.ro/600x600/products/230453/curea-techsuit-w074-pentru-samsung-galaxy-watch-series-22mm-neagra-portocalie-1761255515641.jpg</image>
-      <price>21.07</price>
-      <price_with_vat>21.07</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>368333</mpn>
-      <ean>5949419283817</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Curea Techsuit W074 pentru Samsung Galaxy Watch / Huawei Watch Series, 22mm, Neagra Portocalie</description>
     </product>
     <product>
       <uid>368334</uid>
@@ -255802,23 +254799,6 @@
       <description>Adaptor Retea UGREEN CM210, RJ45 - 2 x RJ45, Set 2 bucati, Negru</description>
     </product>
     <product>
-      <uid>369391</uid>
-      <name>Adaptor Retea UGREEN NW261, RJ45 - RJ45, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-pc-laptop-retea/adaptor-retea-ugreen-nw261-rj45-rj45-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/231509/adaptor-retea-ugreen-nw261-rj45-rj45-negru-1762253106960.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Adaptoare și conectori pentru cabluri de rețea</category>
-      <manufacturer>UGREEN</manufacturer>
-      <mpn>369391</mpn>
-      <ean>6941876211173</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Adaptor Retea UGREEN NW261, RJ45 - RJ45, Negru</description>
-    </product>
-    <product>
       <uid>369392</uid>
       <name>Adaptor Bluetooth USB UGREEN CM748 (45134), Negru</name>
       <link>https://www.gsmnet.ro/accesorii-pc-laptop-accesorii-usb/adaptor-bluetooth-usb-ugreen-cm748-45134-negru</link>
@@ -255919,23 +254899,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Tastatura Gaming Wired USB HAVIT KB896L, RGB, 1.2m, Roz</description>
-    </product>
-    <product>
-      <uid>369446</uid>
-      <name>DeskPad Gaming HAVIT MP848, 700mm x 300mm x 3mm, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-pc-laptop-tastatura-mouse/deskpad-gaming-havit-mp848-700mm-x-300mm-x-3mm-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/231564/mousepad-gaming-havit-mp848-negru-1762254772782.jpg</image>
-      <price>27.27</price>
-      <price_with_vat>27.27</price_with_vat>
-      <vat>24.00</vat>
-      <category>Tastaturi PC</category>
-      <manufacturer>HAVIT</manufacturer>
-      <mpn>369446</mpn>
-      <ean>6939119041137</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>DeskPad Gaming HAVIT MP848, 700mm x 300mm x 3mm, Negru</description>
     </product>
     <product>
       <uid>369447</uid>
@@ -259576,23 +258539,6 @@
       <description>Incarcator Auto Borofone BZ28A Trophie, 30W, 3A, 1 x USB-A - 1 x USB-C, Negru</description>
     </product>
     <product>
-      <uid>370042</uid>
-      <name>Suport Auto Magnetic Borofone BH135 Parker, Universal, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-suporturi-telefoane/suport-auto-magnetic-borofone-bh135-parker-universal-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/232068/suport-auto-magnetic-borofone-bh135-parker-universal-negru-1763071030938.jpeg</image>
-      <price>12.39</price>
-      <price_with_vat>12.39</price_with_vat>
-      <vat>24.00</vat>
-      <category>Suporturi pentru telefoane mobile</category>
-      <manufacturer>Borofone</manufacturer>
-      <mpn>370042</mpn>
-      <ean>6941991121401</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Suport Auto Magnetic Borofone BH135 Parker, Universal, Negru</description>
-    </product>
-    <product>
       <uid>370044</uid>
       <name>Suport Auto Borofone BH133 Rio, 4.5inch - 7inch, Negru</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-suporturi-telefoane/suport-auto-borofone-bh133-rio-4-5inch-7inch-negru</link>
@@ -259676,23 +258622,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Cablu Date si Incarcare USB-C - USB-C Borofone BX110 Beneficio, 60W, 1m, Alb</description>
-    </product>
-    <product>
-      <uid>370051</uid>
-      <name>Cablu Date si Incarcare USB-A - USB-C Borofone BX110 Beneficio, 18W, 1m, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/cablu-date-incarcare-usb-a-usb-c-borofone-bx110-beneficio-18w-1m-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/232077/cablu-date-incarcare-usb-a-usb-c-borofone-bx110-beneficio-18w-1m-negru-1763070782336.jpg</image>
-      <price>7.43</price>
-      <price_with_vat>7.43</price_with_vat>
-      <vat>24.00</vat>
-      <category>Adaptoare și conectori pentru cabluri de rețea</category>
-      <manufacturer>Borofone</manufacturer>
-      <mpn>370051</mpn>
-      <ean>6941991120749</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Cablu Date si Incarcare USB-A - USB-C Borofone BX110 Beneficio, 18W, 1m, Negru</description>
     </product>
     <product>
       <uid>370052</uid>
@@ -262243,23 +261172,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Casti Gaming 3.5mm HAVIT H2008d, 2m, Negre Rosi</description>
-    </product>
-    <product>
-      <uid>370348</uid>
-      <name>Casti Gaming 3.5mm HAVIT H2040d, RGB, 2.1m, Negre</name>
-      <link>https://www.gsmnet.ro/accesorii-pc-laptop-accesorii-audio-video/casti-gaming-3-5mm-havit-h2040d-rgb-2-1m-negre</link>
-      <image>https://img.gsmnet.ro/600x600/products/232377/casti-gaming-3-5mm-havit-h2040d-rgb-2-1m-negre-1763385196437.jpg</image>
-      <price>42.15</price>
-      <price_with_vat>42.15</price_with_vat>
-      <vat>24.00</vat>
-      <category>Accesorii diverse pentru TV și video</category>
-      <manufacturer>HAVIT</manufacturer>
-      <mpn>370348</mpn>
-      <ean>6939119065140</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Casti Gaming 3.5mm HAVIT H2040d, RGB, 2.1m, Negre</description>
     </product>
     <product>
       <uid>370349</uid>
@@ -272530,23 +271442,6 @@
       <description>Husa pentru Samsung Galaxy Tab A11 / Tab A9, Techsuit, Flex Trifold New Model, Verde</description>
     </product>
     <product>
-      <uid>371368</uid>
-      <name>Husa pentru Samsung Galaxy Tab A11 / Tab A9, Techsuit, Flex Trifold New Model, Verde Matcha</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-tab-a11-tab-a9-techsuit-flex-trifold-new-model-verde-matcha</link>
-      <image>https://img.gsmnet.ro/600x600/products/233397/husa-pentru-samsung-galaxy-tab-a11-tab-a9-techsuit-flex-trifold-new-model-verde-inchis-1764836447633.jpg</image>
-      <price>30.99</price>
-      <price_with_vat>30.99</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>371368</mpn>
-      <ean>5949419347489</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy Tab A11 / Tab A9, Techsuit, Flex Trifold New Model, Verde Matcha</description>
-    </product>
-    <product>
       <uid>371370</uid>
       <name>Husa pentru Samsung Galaxy Tab A11 / Tab A9, Techsuit, Flex Trifold New Model, Gri</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-tab-a11-tab-a9-techsuit-flex-trifold-new-model-gri</link>
@@ -282475,23 +281370,6 @@
       <description>Cablu Date si Incarcare USB-A - USB-C Baseus Gem, 100W, 2m, Alb P10373002211-01</description>
     </product>
     <product>
-      <uid>372510</uid>
-      <name>Cablu Date si Incarcare USB-C - USB-C Baseus Gem, 100W, 1m, Alb P10373000211-00</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/cablu-date-incarcare-usb-c-usb-c-baseus-gem-100w-1m-alb-p10373000211-00</link>
-      <image>https://img.gsmnet.ro/600x600/products/234539/cablu-date-incarcare-usb-c-usb-c-baseus-gem-100w-1m-alb-p10373000211-00-1765925948223.jpg</image>
-      <price>18.59</price>
-      <price_with_vat>18.59</price_with_vat>
-      <vat>24.00</vat>
-      <category>Adaptoare și conectori pentru cabluri de rețea</category>
-      <manufacturer>Baseus</manufacturer>
-      <mpn>P10373000211-00</mpn>
-      <ean>6932172658793</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Cablu Date si Incarcare USB-C - USB-C Baseus Gem, 100W, 1m, Alb P10373000211-00</description>
-    </product>
-    <product>
       <uid>372511</uid>
       <name>Cablu Date si Incarcare USB-C - USB-C Baseus Gem, 100W, 1m, Bleu P10373000311-00</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/cablu-date-incarcare-usb-c-usb-c-baseus-gem-100w-1m-bleu-p10373000311-00</link>
@@ -286283,23 +285161,6 @@
       <description>Suport cu Ventuze Techsuit SY-PAD, Galben</description>
     </product>
     <product>
-      <uid>372909</uid>
-      <name>Suport cu Ventuze Techsuit SB-CUP, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-suporturi-telefoane/suport-cu-ventuze-techsuit-sb-cup-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/234938/suport-cu-ventuze-techsuit-sb-cup-negru-1766012372408.jpg</image>
-      <price>9.91</price>
-      <price_with_vat>9.91</price_with_vat>
-      <vat>24.00</vat>
-      <category>Suporturi pentru telefoane mobile</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>372909</mpn>
-      <ean>5949419202900</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Suport cu Ventuze Techsuit SB-CUP, Negru</description>
-    </product>
-    <product>
       <uid>372910</uid>
       <name>Suport cu Ventuze Techsuit SR-PAD, Rosu</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-suporturi-telefoane/suport-cu-ventuze-techsuit-sr-pad-rosu</link>
@@ -286434,23 +285295,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Suport cu Ventuze Techsuit SO-PAD, Portocaliu</description>
-    </product>
-    <product>
-      <uid>372918</uid>
-      <name>Suport cu Ventuze Techsuit SP-CUP, Roz</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-suporturi-telefoane/suport-cu-ventuze-techsuit-sp-cup-roz</link>
-      <image>https://img.gsmnet.ro/600x600/products/234947/suport-cu-ventuze-techsuit-sp-cup-roz-1766012400725.jpg</image>
-      <price>9.91</price>
-      <price_with_vat>9.91</price_with_vat>
-      <vat>24.00</vat>
-      <category>Suporturi pentru telefoane mobile</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>372918</mpn>
-      <ean>5949419202924</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Suport cu Ventuze Techsuit SP-CUP, Roz</description>
     </product>
     <product>
       <uid>372919</uid>
@@ -299254,23 +298098,6 @@
       <description>Placa cu Conector Incarcare - Microfon - Modul Cititor SIM Honor 400 Smart 4G, Service Pack 0235AQWU</description>
     </product>
     <product>
-      <uid>374470</uid>
-      <name>Baterie Externa Wireless Proove Hoodman, 10000mAh, 20W, PD + FQI, 1 x QI - 1 x USB-C, Neagra PBH120010001</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-baterii-externe/baterie-externa-wireless-proove-hoodman-10000mah-20w-pd-plus-fqi-1-x-qi-1-x-usb-c-neagra-pbh120010001</link>
-      <image>https://img.gsmnet.ro/600x600/products/236504/baterie-externa-wireless-proove-hoodman-10000mah-20w-pd-plus-fqi-1-x-qi-1-x-usb-c-neagra-1769168961562.jpg</image>
-      <price>54.55</price>
-      <price_with_vat>54.55</price_with_vat>
-      <vat>24.00</vat>
-      <category>Baterii externe</category>
-      <manufacturer>Proove</manufacturer>
-      <mpn>374470</mpn>
-      <ean>6901112004549</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Baterie Externa Wireless Proove Hoodman, 10000mAh, 20W, PD + FQI, 1 x QI - 1 x USB-C, Neagra PBH120010001</description>
-    </product>
-    <product>
       <uid>374471</uid>
       <name>Baterie Externa Wireless Proove Hoodman, 10000mAh, 20W, PD + FQI, 1 x QI - 1 x USB-C, Gri PBH120010003</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-baterii-externe/baterie-externa-wireless-proove-hoodman-10000mah-20w-pd-plus-fqi-1-x-qi-1-x-usb-c-gri-pbh120010003</link>
@@ -300833,23 +299660,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Samsung Galaxy S26 Plus S947, Techsuit, Magic Shield, Neagra</description>
-    </product>
-    <product>
-      <uid>374605</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy S26 S942, Techsuit, HaloFrost II, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-s26-s942-techsuit-halofrost-ii-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/236639/husa-magsafe-pentru-samsung-galaxy-s26-techsuit-halofrost-ii-neagra-1769169328134.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>374605</mpn>
-      <ean>5949419342033</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy S26 S942, Techsuit, HaloFrost II, Neagra</description>
     </product>
     <product>
       <uid>374606</uid>
@@ -302569,23 +301379,6 @@
       <description>Card Memorie microSDHC Imro, 16Gb, Clasa 4, Cu Adaptor</description>
     </product>
     <product>
-      <uid>374795</uid>
-      <name>Cablu Date si Incarcare USB-C - USB-C Baseus Discolor, 100W, 1m, Argintiu E0420702</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/cablu-date-incarcare-usb-c-usb-c-baseus-discolor-100w-1m-argintiu-e0420702</link>
-      <image>https://img.gsmnet.ro/600x600/products/236829/cablu-date-incarcare-usb-c-usb-c-baseus-discolor-100w-1m-argintiu-e0420701-176946555995.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Adaptoare și conectori pentru cabluri de rețea</category>
-      <manufacturer>Baseus</manufacturer>
-      <mpn>E0420702</mpn>
-      <ean>6932172699178</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Cablu Date si Incarcare USB-C - USB-C Baseus Discolor, 100W, 1m, Argintiu E0420702</description>
-    </product>
-    <product>
       <uid>374796</uid>
       <name>Cablu Date si Incarcare USB-C - USB-C Baseus Discolor, 100W, 2m, Albastru Verde E0420701</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/cablu-date-incarcare-usb-c-usb-c-baseus-discolor-100w-2m-albastru-verde-e0420701</link>
@@ -303470,23 +302263,6 @@
       <description>Husa pentru Samsung Galaxy A57 5G, Techsuit, CamShield, Albastra</description>
     </product>
     <product>
-      <uid>374917</uid>
-      <name>Husa pentru Samsung Galaxy A37 5G, Techsuit, ColorVerse 360, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a37-5g-techsuit-colorverse-360-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/236951/husa-pentru-samsung-galaxy-a37-5g-techsuit-colorverse-360-neagra-1769976976562.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>374917</mpn>
-      <ean>5949419352322</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy A37 5G, Techsuit, ColorVerse 360, Neagra</description>
-    </product>
-    <product>
       <uid>374918</uid>
       <name>Husa pentru Samsung Galaxy A37 5G, Techsuit, ColorVerse 360, Roz</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a37-5g-techsuit-colorverse-360-roz</link>
@@ -303587,23 +302363,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Samsung Galaxy A57 5G, Techsuit, ColorVerse 360, Albastra</description>
-    </product>
-    <product>
-      <uid>374924</uid>
-      <name>Husa pentru Samsung Galaxy A57 5G, Techsuit, ColorVerse 360, Mov</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a57-5g-techsuit-colorverse-360-mov</link>
-      <image>https://img.gsmnet.ro/600x600/products/236958/husa-pentru-samsung-galaxy-a57-5g-techsuit-colorverse-360-mov-1769976997458.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>374924</mpn>
-      <ean>5949419352254</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy A57 5G, Techsuit, ColorVerse 360, Mov</description>
     </product>
     <product>
       <uid>374925</uid>
@@ -305544,23 +304303,6 @@
       <description>Incarcator Statie ESR CryoBoost QI 6in1, 100W, 2 x USB-A - 1 x USB-C, Alb</description>
     </product>
     <product>
-      <uid>375122</uid>
-      <name>Controller Techsuit V8, Albastru</name>
-      <link>https://www.gsmnet.ro/gadgeturi-utile/controller-techsuit-v8-albastru</link>
-      <image>https://img.gsmnet.ro/600x600/products/237156/controller-techsuit-v8-albastru-1770021525551.jpg</image>
-      <price>37.19</price>
-      <price_with_vat>37.19</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse gadgeturi</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>375122</mpn>
-      <ean>5949419203396</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Controller Techsuit V8, Albastru</description>
-    </product>
-    <product>
       <uid>375124</uid>
       <name>Lavaliera Acefast R2, USB-C, Set 2 bucati, Neagra</name>
       <link>https://www.gsmnet.ro/gadgeturi-utile/lavaliera-acefast-r2-usb-c-set-2-bucati-neagra</link>
@@ -305831,23 +304573,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Suport Cap Camera Sport Techsuit JX-003 pentru GoPro Series, Gri</description>
-    </product>
-    <product>
-      <uid>375174</uid>
-      <name>Curea Ringke Metal One Air pentru Samsung Galaxy Watch9 / Watch8 / Watch8 Classic Series, Argintie</name>
-      <link>https://www.gsmnet.ro/wearables-accesorii-wearables/curea-ringke-metal-one-air-pentru-samsung-galaxy-watch9-watch8-watch8-classic-series-argintie</link>
-      <image>https://img.gsmnet.ro/600x600/products/237208/curea-ringke-metal-one-air-pentru-samsung-galaxy-watch8-watch8-classic-series-argintie-1770107197730.jpg</image>
-      <price>42.15</price>
-      <price_with_vat>42.15</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse accesorii pentru dispozitive purtabile</category>
-      <manufacturer>Ringke</manufacturer>
-      <mpn>375174</mpn>
-      <ean>8800328813786</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Curea Ringke Metal One Air pentru Samsung Galaxy Watch9 / Watch8 / Watch8 Classic Series, Argintie</description>
     </product>
     <product>
       <uid>375175</uid>
@@ -306205,23 +304930,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Ochelari De Calculator Barbati Techsuit 2225, Anti-Blue Light, Negri</description>
-    </product>
-    <product>
-      <uid>375254</uid>
-      <name>Ochelari De Calculator Barbati Techsuit 2227, Anti-Blue Light, Negri</name>
-      <link>https://www.gsmnet.ro/gadgeturi-utile/ochelari-de-calculator-barbati-techsuit-2227-anti-blue-light-negri</link>
-      <image>https://img.gsmnet.ro/600x600/products/237288/ochelari-de-calculator-barbati-techsuit-2227-anti-blue-light-negri-1770279583482.jpg</image>
-      <price>23.55</price>
-      <price_with_vat>23.55</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse gadgeturi</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>375254</mpn>
-      <ean>5949419340800</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Ochelari De Calculator Barbati Techsuit 2227, Anti-Blue Light, Negri</description>
     </product>
     <product>
       <uid>375257</uid>
@@ -306800,23 +305508,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Ochelari De Calculator Dama Techsuit 86162, Anti-Blue Light, Argintii Maro</description>
-    </product>
-    <product>
-      <uid>375313</uid>
-      <name>Ochelari De Calculator Dama Techsuit 8808, Anti-Blue Light, Negri</name>
-      <link>https://www.gsmnet.ro/gadgeturi-utile/ochelari-de-calculator-dama-techsuit-8808-anti-blue-light-negri</link>
-      <image>https://img.gsmnet.ro/600x600/products/237347/ochelari-de-calculator-dama-techsuit-8808-anti-blue-light-negri-1770280400219.jpg</image>
-      <price>19.83</price>
-      <price_with_vat>19.83</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse gadgeturi</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>375313</mpn>
-      <ean>5949419340220</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Ochelari De Calculator Dama Techsuit 8808, Anti-Blue Light, Negri</description>
     </product>
     <product>
       <uid>375314</uid>
@@ -309403,23 +308094,6 @@
       <description>Conector Incarcare Motorola Moto G77 / G67, Service Pack S948E97261</description>
     </product>
     <product>
-      <uid>375540</uid>
-      <name>Buzzer Motorola Moto G77 / G67, Service Pack S948E98991</name>
-      <link>https://www.gsmnet.ro/piese-componente-piese/buzzer-motorola-moto-g77-g67-service-pack-s948e98991</link>
-      <image>https://img.gsmnet.ro/600x600/products/237574/buzzer-motorola-moto-g77-1-1771859403.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Piese de schimb diverse pentru telefoane mobile</category>
-      <manufacturer>Motorola</manufacturer>
-      <mpn>S948E98992</mpn>
-      <ean>0660982745803</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Buzzer Motorola Moto G77 / G67, Service Pack S948E98991</description>
-    </product>
-    <product>
       <uid>375541</uid>
       <name>Adeziv Capac Baterie Motorola Moto G17, Service Pack S948F12616</name>
       <link>https://www.gsmnet.ro/piese-componente-suruburi-adezivi/adeziv-capac-baterie-motorola-moto-g17-service-pack-s948f12616</link>
@@ -310695,23 +309369,6 @@
       <description>Husa MagSafe pentru Samsung Galaxy S26 Plus S947, Techsuit, HaloFrost II, Mov</description>
     </product>
     <product>
-      <uid>375682</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy S26 S942, Techsuit, Luxury Crystal, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-s26-s942-techsuit-luxury-crystal-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/237716/husa-magsafe-pentru-samsung-galaxy-s26-techsuit-luxury-crystal-neagra-177062849581.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>375682</mpn>
-      <ean>5949419345621</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy S26 S942, Techsuit, Luxury Crystal, Neagra</description>
-    </product>
-    <product>
       <uid>375683</uid>
       <name>Husa MagSafe pentru Samsung Galaxy S26 S942, Techsuit, Luxury Crystal, Roz</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-s26-s942-techsuit-luxury-crystal-roz</link>
@@ -310897,23 +309554,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Techsuit, Luxury Crystal, Aurie</description>
-    </product>
-    <product>
-      <uid>375696</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Techsuit, Luxury Crystal, Mov Deschis</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-s26-ultra-s948-techsuit-luxury-crystal-mov-deschis</link>
-      <image>https://img.gsmnet.ro/600x600/products/237730/husa-magsafe-pentru-samsung-galaxy-s26-ultra-techsuit-luxury-crystal-mov-deschis-1770628524575.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>375696</mpn>
-      <ean>5949419345478</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Techsuit, Luxury Crystal, Mov Deschis</description>
     </product>
     <product>
       <uid>375697</uid>
@@ -316101,23 +314741,6 @@
       <description>Husa pentru Samsung Galaxy A37 5G, Techsuit, CamShield, Verde</description>
     </product>
     <product>
-      <uid>376179</uid>
-      <name>Husa pentru Samsung Galaxy A57 5G, Techsuit, CamShield, Roz Aurie</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a57-5g-techsuit-camshield-roz-aurie</link>
-      <image>https://img.gsmnet.ro/600x600/products/238213/husa-pentru-samsung-galaxy-a57-5g-techsuit-camshield-roz-aurie-1770970877800.jpg</image>
-      <price>13.63</price>
-      <price_with_vat>13.63</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>376179</mpn>
-      <ean>5949419353084</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy A57 5G, Techsuit, CamShield, Roz Aurie</description>
-    </product>
-    <product>
       <uid>376181</uid>
       <name>Husa pentru Samsung Galaxy A57 5G, Techsuit, CamShield, Aurie</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a57-5g-techsuit-camshield-aurie</link>
@@ -316711,23 +315334,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa Ringke pentru Samsung Galaxy Buds4 / Buds4 Pro, Mov Deschis</description>
-    </product>
-    <product>
-      <uid>376218</uid>
-      <name>Folie de protectie Camera Spate Ringke pentru Samsung Galaxy S26 Plus S947 / S26, Sticla Securizata, Set 2 bucati, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-camera-spate-ringke-pentru-samsung-galaxy-s26-plus-s947-s26-sticla-securizata-set-2-bucati-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/238252/folie-de-protectie-camera-spate-ringke-pentru-samsung-galaxy-s26-plus-s26-sticla-securizata-set-2-bucati-neagra-1770970842562.jpg</image>
-      <price>26.03</price>
-      <price_with_vat>26.03</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>Ringke</manufacturer>
-      <mpn>376218</mpn>
-      <ean>8800328815407</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Camera Spate Ringke pentru Samsung Galaxy S26 Plus S947 / S26, Sticla Securizata, Set 2 bucati, Neagra</description>
     </product>
     <product>
       <uid>376219</uid>
@@ -317578,23 +316184,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Samsung Galaxy S26 S942, Techsuit, SoftFlex, Neagra</description>
-    </product>
-    <product>
-      <uid>376372</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Techsuit, SoftFlex, Roz Inchis</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-s26-ultra-s948-techsuit-softflex-roz-inchis</link>
-      <image>https://img.gsmnet.ro/600x600/products/238406/husa-magsafe-pentru-samsung-galaxy-s26-ultra-techsuit-softflex-roz-inchis-1771489193642.jpg</image>
-      <price>12.39</price>
-      <price_with_vat>12.39</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>376372</mpn>
-      <ean>5949419342705</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Techsuit, SoftFlex, Roz Inchis</description>
     </product>
     <product>
       <uid>376378</uid>
@@ -319824,23 +318413,6 @@
       <description>Husa pentru Samsung Galaxy S26 S942, Guess, Fixed Glitter Big 4G Metal Frame, Neagra</description>
     </product>
     <product>
-      <uid>376648</uid>
-      <name>Husa pentru Samsung Galaxy S26 Ultra S948, Guess, Fixed Glitter Big 4G Metal Frame, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-s26-ultra-s948-guess-fixed-glitter-big-4g-metal-frame-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/238682/husa-pentru-samsung-galaxy-s26-ultra-guess-fixed-glitter-big-4g-metal-frame-neagra-1771936771362.jpg</image>
-      <price>40.91</price>
-      <price_with_vat>40.91</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Guess</manufacturer>
-      <mpn>376648</mpn>
-      <ean>3666339613938</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy S26 Ultra S948, Guess, Fixed Glitter Big 4G Metal Frame, Neagra</description>
-    </product>
-    <product>
       <uid>376652</uid>
       <name>Folie de protectie Ecran 3MK HardGlass pentru Honor Magic8 Lite, Sticla Securizata, Full Glue</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-ecran-3mk-hardglass-pentru-honor-magic8-lite-sticla-securizata-full-glue</link>
@@ -320929,23 +319501,6 @@
       <description>Incarcator Retea Wireless Yesido DS39, 15W, 1.67A, Negru</description>
     </product>
     <product>
-      <uid>376785</uid>
-      <name>Incarcator Retea Wireless Yesido DS40 3in1, 25W, 1.67A, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-incarcatoare/incarcator-retea-wireless-yesido-ds40-3in1-25w-1-67a-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/238819/incarcator-retea-wireless-yesido-ds40-3in1-25w-1-67a-negru-177209795286.jpg</image>
-      <price>65.71</price>
-      <price_with_vat>65.71</price_with_vat>
-      <vat>24.00</vat>
-      <category>Incarcatoare Telefoane</category>
-      <manufacturer>Yesido</manufacturer>
-      <mpn>376785</mpn>
-      <ean>6942314415535</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Incarcator Retea Wireless Yesido DS40 3in1, 25W, 1.67A, Negru</description>
-    </product>
-    <product>
       <uid>376789</uid>
       <name>Lanterna Led Yesido TC10, 220lm</name>
       <link>https://www.gsmnet.ro/gadgeturi-baterii-lanterne/lanterna-led-yesido-tc10-220lm</link>
@@ -321592,23 +320147,6 @@
       <description>Husa MagSafe pentru Apple iPhone 17 Pro, Tech-Protect, Flexair Hybrid CC, Transparenta</description>
     </product>
     <product>
-      <uid>376883</uid>
-      <name>Husa MagSafe pentru Apple iPhone 17 Pro Max, Tech-Protect, Flexair Hybrid CC, Transparenta</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-17-pro-max-tech-protect-flexair-hybrid-cc-transparenta</link>
-      <image>https://img.gsmnet.ro/600x600/products/238917/husa-magsafe-pentru-apple-1-1772527618.jpg</image>
-      <price>23.55</price>
-      <price_with_vat>23.55</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Tech-Protect</manufacturer>
-      <mpn>376883</mpn>
-      <ean>5906302319640</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Apple iPhone 17 Pro Max, Tech-Protect, Flexair Hybrid CC, Transparenta</description>
-    </product>
-    <product>
       <uid>376887</uid>
       <name>Cablu Date si Incarcare USB-C - USB-C Tech-Protect Ultraboost DNA MagTwist, 100W, 2m, Gri</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/cablu-date-incarcare-usb-c-usb-c-tech-protect-ultraboost-dna-magtwist-100w-2m-gri</link>
@@ -322017,23 +320555,6 @@
       <description>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Guess, Perforated Logo, Neagra</description>
     </product>
     <product>
-      <uid>376974</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Guess, 4G Embossed Ring, Roz</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-s26-ultra-s948-guess-4g-embossed-ring-roz</link>
-      <image>https://img.gsmnet.ro/600x600/products/239007/husa-magsafe-pentru-samsung-1-1790603223.jpg</image>
-      <price>47.11</price>
-      <price_with_vat>47.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Guess</manufacturer>
-      <mpn>376974</mpn>
-      <ean>3666339613266</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Guess, 4G Embossed Ring, Roz</description>
-    </product>
-    <product>
       <uid>376976</uid>
       <name>Husa pentru Samsung Galaxy S26 S942, Guess, Fixed Glitter Triangle Logo, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-s26-s942-guess-fixed-glitter-triangle-logo-neagra</link>
@@ -322185,23 +320706,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Folie de protectie Ecran Smart Protection Premium Classic pentru Google Pixel 10a, Plastic, Set 2 bucati</description>
-    </product>
-    <product>
-      <uid>376993</uid>
-      <name>Folie de protectie Ecran Smart Protection Premium Classic pentru Xiaomi 17, Plastic, Set 2 bucati</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-ecran-smart-protection-premium-classic-pentru-xiaomi-17-plastic-set-2-bucati</link>
-      <image>https://img.gsmnet.ro/600x600/products/239026/folie-de-protectie-ecran-smart-protection-premium-classic-pentru-xiaomi-17-plastic-set-2-bucati-1772699631120.jpg</image>
-      <price>32.23</price>
-      <price_with_vat>32.23</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>Smart Protection</manufacturer>
-      <mpn>376993</mpn>
-      <ean>5949419360952</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Ecran Smart Protection Premium Classic pentru Xiaomi 17, Plastic, Set 2 bucati</description>
     </product>
     <product>
       <uid>376994</uid>
@@ -325587,23 +324091,6 @@
       <description>Folie de protectie Ecran ESR Paper Feel UltraFit pentru Apple iPad Air 11 (2026) / Air 11 (2025), Plastic, Set 2 bucati</description>
     </product>
     <product>
-      <uid>377508</uid>
-      <name>Folie de protectie Camera Spate 3MK Protection pentru Motorola Edge 70 Ultra / Signature, Sticla Flexibila, Set 4 bucati, Transparenta</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-camera-spate-3mk-protection-pentru-motorola-edge-70-ultra-signature-sticla-flexibila-set-4-bucati-transparenta</link>
-      <image>https://img.gsmnet.ro/600x600/products/239541/folie-de-protectie-camera-spate-3mk-protection-pentru-motorola-edge-70-ultra-signature-sticla-flexibila-set-4-bucati-transparenta-1773741639720.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>3MK</manufacturer>
-      <mpn>377508</mpn>
-      <ean>5903108754705</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Camera Spate 3MK Protection pentru Motorola Edge 70 Ultra / Signature, Sticla Flexibila, Set 4 bucati, Transparenta</description>
-    </product>
-    <product>
       <uid>377510</uid>
       <name>Folie de protectie Camera Spate 3MK Protection pentru Xiaomi Redmi Note 15 Pro 5G, Sticla Flexibila, Set 4 bucati, Transparenta</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-camera-spate-3mk-protection-pentru-xiaomi-redmi-note-15-pro-5g-sticla-flexibila-set-4-bucati-transparenta</link>
@@ -326097,23 +324584,6 @@
       <description>Geam Ecran + OCA MP compatibil cu Samsung Galaxy S25 Ultra S938, Negru</description>
     </product>
     <product>
-      <uid>377547</uid>
-      <name>Handsfree Bluetooth JBL Tune 530BT, MultiPoint, A2DP, Negru JBLT530BTBLK</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-casti-audio/handsfree-bluetooth-jbl-tune-530bt-multipoint-a2dp-negru-jblt530btblk</link>
-      <image>https://img.gsmnet.ro/600x600/products/239580/handsfree-bluetooth-jbl-tune-1-1774531238.png</image>
-      <price>84.31</price>
-      <price_with_vat>84.31</price_with_vat>
-      <vat>24.00</vat>
-      <category>Căști audio</category>
-      <manufacturer>JBL</manufacturer>
-      <mpn>JBLT530BTBLK</mpn>
-      <ean>1200130029967</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Handsfree Bluetooth JBL Tune 530BT, MultiPoint, A2DP, Negru JBLT530BTBLK</description>
-    </product>
-    <product>
       <uid>377550</uid>
       <name>Handsfree Bluetooth JBL Tune 730BT, MultiPoint, A2DP, Negru JBLT730BTBLK</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-casti-audio/handsfree-bluetooth-jbl-tune-730bt-multipoint-a2dp-negru-jblt730btblk</link>
@@ -326486,23 +324956,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Xiaomi Redmi Note 15 4G, Techsuit, eFold, Neagra</description>
-    </product>
-    <product>
-      <uid>377620</uid>
-      <name>Husa pentru Samsung Galaxy A37 5G, Techsuit, RuggedCam, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a37-5g-techsuit-ruggedcam-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/239653/husa-pentru-samsung-galaxy-a37-5g-techsuit-ruggedcam-neagra-1773924967320.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>377620</mpn>
-      <ean>5949419359215</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy A37 5G, Techsuit, RuggedCam, Neagra</description>
     </product>
     <product>
       <uid>377624</uid>
@@ -328203,23 +326656,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Samsung Galaxy S26 S942, Spigen, Tough Armor, Gri ACS10739</description>
-    </product>
-    <product>
-      <uid>377823</uid>
-      <name>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Spigen, Tough Armor, Neagra ACS10684</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-samsung-galaxy-s26-ultra-s948-spigen-tough-armor-neagra-acs10684</link>
-      <image>https://img.gsmnet.ro/600x600/products/239856/husa-magsafe-pentru-samsung-galaxy-s26-ultra-s948-spigen-tough-armor-neagra-1774446932165.jpg</image>
-      <price>50.83</price>
-      <price_with_vat>50.83</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Spigen</manufacturer>
-      <mpn>ACS10684</mpn>
-      <ean>8800283318166</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Spigen, Tough Armor, Neagra ACS10684</description>
     </product>
     <product>
       <uid>377824</uid>
@@ -330141,23 +328577,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Samsung Galaxy S26 Ultra S948, Karl Lagerfeld, Karl &amp; Choupette Head's Pin, Roz</description>
-    </product>
-    <product>
-      <uid>378107</uid>
-      <name>Husa pentru Samsung Galaxy S26 Plus S947, Karl Lagerfeld, Saffiano Karl &amp; Choupette's Head Pin, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-s26-plus-s947-karl-lagerfeld-saffiano-karl-choupette-s-head-pin-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/240030/husa-pentru-samsung-galaxy-s26-plus-s947-karl-lagerfeld-saffiano-karl-choupette-s-head-pin-neagra-1774818916250.jpg</image>
-      <price>50.83</price>
-      <price_with_vat>50.83</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Karl Lagerfeld</manufacturer>
-      <mpn>378107</mpn>
-      <ean>3666339612320</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy S26 Plus S947, Karl Lagerfeld, Saffiano Karl &amp; Choupette's Head Pin, Neagra</description>
     </product>
     <product>
       <uid>378109</uid>
@@ -333016,23 +331435,6 @@
       <description>Snur Telefon Techsuit RWS1-01, Gri</description>
     </product>
     <product>
-      <uid>378336</uid>
-      <name>Snur Telefon Techsuit RWS2-03, Negru</name>
-      <link>https://www.gsmnet.ro/gadgeturi-utile/snur-telefon-techsuit-rws2-03-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/240259/snur-telefon-techsuit-rws2-03-negru-1774871649985.jpg</image>
-      <price>13.63</price>
-      <price_with_vat>13.63</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse gadgeturi</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>378336</mpn>
-      <ean>5949419271951</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Snur Telefon Techsuit RWS2-03, Negru</description>
-    </product>
-    <product>
       <uid>378341</uid>
       <name>Baterie Externa Joyroom JR-PBF14 Pro, 20000mAh, 22.5W, QC + PD, 1 x USB-C - 2 x USB-A, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-baterii-externe/baterie-externa-joyroom-jr-pbf14-pro-20000mah-22-5w-qc-plus-pd-1-x-usb-c-2-x-usb-a-neagra</link>
@@ -333575,23 +331977,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Oppo Find X6 Pro, DUX DUCIS, Skin Pro, Neagra</description>
-    </product>
-    <product>
-      <uid>378621</uid>
-      <name>Husa pentru Samsung Galaxy A06 A065, Techsuit, Glaze, Albastra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a06-a065-techsuit-glaze-albastra</link>
-      <image>https://img.gsmnet.ro/600x600/products/240544/husa-pentru-samsung-galaxy-a06-a065-techsuit-glaze-albastra-177546441091.jpg</image>
-      <price>9.91</price>
-      <price_with_vat>9.91</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>378621</mpn>
-      <ean>5949419231986</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy A06 A065, Techsuit, Glaze, Albastra</description>
     </product>
     <product>
       <uid>378623</uid>
@@ -338966,23 +337351,6 @@
       <description>Incarcator Retea Cu Cablu USB-C Acefast A113 Display, 20W, 3A, 1 x USB-C, Negru</description>
     </product>
     <product>
-      <uid>379180</uid>
-      <name>Incarcator Retea Acefast A119, 45W, 3A, 1 x USB-C, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-incarcatoare/incarcator-retea-acefast-a119-45w-3a-1-x-usb-c-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/241078/incarcator-retea-acefast-a119-45w-3a-1-x-usb-c-negru-1776947325928.jpg</image>
-      <price>26.03</price>
-      <price_with_vat>26.03</price_with_vat>
-      <vat>24.00</vat>
-      <category>Incarcatoare Telefoane</category>
-      <manufacturer>Acefast</manufacturer>
-      <mpn>379180</mpn>
-      <ean>6974316285007</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Incarcator Retea Acefast A119, 45W, 3A, 1 x USB-C, Negru</description>
-    </product>
-    <product>
       <uid>379181</uid>
       <name>Incarcator Retea Lito LC28, 20W, 3A, 1 x USB-A - 1 x USB-C, Alb</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-incarcatoare/incarcator-retea-lito-lc28-20w-3a-1-x-usb-a-1-x-usb-c-alb</link>
@@ -339814,23 +338182,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Motorola Edge 70 Ultra / Signature, Techsuit, Clear, Transparenta</description>
-    </product>
-    <product>
-      <uid>379530</uid>
-      <name>Folie de protectie Camera Spate Techsuit pentru Motorola Edge 70, Sticla Securizata, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-camera-spate-techsuit-pentru-motorola-edge-70-sticla-securizata-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/241428/folie-de-protectie-camera-spate-techsuit-pentru-motorola-edge-70-sticla-securizata-neagra-1777284552685.jpg</image>
-      <price>7.43</price>
-      <price_with_vat>7.43</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>379530</mpn>
-      <ean>5949419360501</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Camera Spate Techsuit pentru Motorola Edge 70, Sticla Securizata, Neagra</description>
     </product>
     <product>
       <uid>379531</uid>
@@ -349166,23 +347517,6 @@
       <description>Handsfree Bluetooth Anker SoundCore Liberty Buds, TWS, ANC, Alb D1200G21</description>
     </product>
     <product>
-      <uid>380434</uid>
-      <name>Camera Digitala cu functie de printare MaXlife MXPC-100 Kids, Albastra</name>
-      <link>https://www.gsmnet.ro/gadgeturi-utile/camera-digitala-cu-functie-de-printare-maxlife-mxpc-100-kids-albastra</link>
-      <image>https://img.gsmnet.ro/600x600/products/242332/camera-digitala-maxlife-mxpc-100-1-1779436109.png</image>
-      <price>68.19</price>
-      <price_with_vat>68.19</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse gadgeturi</category>
-      <manufacturer>MaXlife</manufacturer>
-      <mpn>380434</mpn>
-      <ean>5907457737167</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Camera Digitala cu functie de printare MaXlife MXPC-100 Kids, Albastra</description>
-    </product>
-    <product>
       <uid>380435</uid>
       <name>Camera Digitala cu functie de printare MaXlife MXPC-100 Kids, Roz</name>
       <link>https://www.gsmnet.ro/gadgeturi-utile/camera-digitala-cu-functie-de-printare-maxlife-mxpc-100-kids-roz</link>
@@ -350237,23 +348571,6 @@
       <description>Husa pentru Sony Xperia 1 VIII, Techsuit, Carbon, Neagra</description>
     </product>
     <product>
-      <uid>380527</uid>
-      <name>Husa pentru Xiaomi Redmi A7 Pro 4G, Techsuit, SparkleSkin, Transparenta</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-xiaomi-redmi-a7-pro-4g-techsuit-sparkleskin-transparenta</link>
-      <image>https://img.gsmnet.ro/600x600/products/242425/husa-pentru-xiaomi-redmi-a7-pro-4g-techsuit-sparkleskin-transparenta-1779358362758.jpg</image>
-      <price>12.39</price>
-      <price_with_vat>12.39</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>380527</mpn>
-      <ean>5949419368811</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Xiaomi Redmi A7 Pro 4G, Techsuit, SparkleSkin, Transparenta</description>
-    </product>
-    <product>
       <uid>380528</uid>
       <name>Husa pentru Xiaomi Redmi A7 Pro 4G, Techsuit, Glinth, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-xiaomi-redmi-a7-pro-4g-techsuit-glinth-neagra</link>
@@ -350286,23 +348603,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Xiaomi Redmi A7 Pro 4G, Techsuit, ArmorMag, Neagra</description>
-    </product>
-    <product>
-      <uid>380530</uid>
-      <name>Husa MagSafe pentru Xiaomi Redmi A7 Pro 4G, Techsuit, ArmorMag, Albastra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-xiaomi-redmi-a7-pro-4g-techsuit-armormag-albastra</link>
-      <image>https://img.gsmnet.ro/600x600/products/242428/husa-magsafe-pentru-xiaomi-redmi-a7-pro-4g-techsuit-armormag-albastra-1779358370133.jpg</image>
-      <price>18.59</price>
-      <price_with_vat>18.59</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>380530</mpn>
-      <ean>5949419368637</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Xiaomi Redmi A7 Pro 4G, Techsuit, ArmorMag, Albastra</description>
     </product>
     <product>
       <uid>380532</uid>
@@ -357530,23 +355830,6 @@
       <description>Ochelari De Soare Copii Techsuit 8351-C27, Polarizati, Verzi</description>
     </product>
     <product>
-      <uid>381343</uid>
-      <name>Suport Auto Baseus Metal Age 3, 4.7inch - 6.7inch, Negru C40467600111-01</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-suporturi-telefoane/suport-auto-baseus-metal-age-3-4-7inch-6-7inch-negru-c40467600111-01</link>
-      <image>https://img.gsmnet.ro/600x600/products/243241/suport-auto-baseus-metal-1-1781252277.jpg</image>
-      <price>30.99</price>
-      <price_with_vat>30.99</price_with_vat>
-      <vat>24.00</vat>
-      <category>Suporturi pentru telefoane mobile</category>
-      <manufacturer>Baseus</manufacturer>
-      <mpn>C40467600111-01</mpn>
-      <ean>6932172663629</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Suport Auto Baseus Metal Age 3, 4.7inch - 6.7inch, Negru C40467600111-01</description>
-    </product>
-    <product>
       <uid>381348</uid>
       <name>Cablu Date si Incarcare USB-A - Lightning HOCO X124, 18W, 1m, Negru</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-cabluri-adaptori/cablu-date-incarcare-usb-a-lightning-hoco-x124-18w-1m-negru</link>
@@ -360862,23 +359145,6 @@
       <description>Snur Telefon cu Margele Bruno Rossi BT-22, Multicolor</description>
     </product>
     <product>
-      <uid>381658</uid>
-      <name>Snur Telefon cu Margele Bruno Rossi BT-18, Multicolor</name>
-      <link>https://www.gsmnet.ro/gadgeturi-utile/snur-telefon-cu-margele-bruno-rossi-bt-18-multicolor</link>
-      <image>https://img.gsmnet.ro/600x600/products/243556/snur-telefon-cu-margele-1-1782371501.png</image>
-      <price>13.63</price>
-      <price_with_vat>13.63</price_with_vat>
-      <vat>24.00</vat>
-      <category>Diverse gadgeturi</category>
-      <manufacturer>Bruno Rossi</manufacturer>
-      <mpn>381658</mpn>
-      <ean>5904643075188</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Snur Telefon cu Margele Bruno Rossi BT-18, Multicolor</description>
-    </product>
-    <product>
       <uid>381661</uid>
       <name>Husa pentru Xiaomi 17T, Techsuit, SoftFlex, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-xiaomi-17t-techsuit-softflex-neagra</link>
@@ -364160,23 +362426,6 @@
       <description>Display cu Touchscreen Samsung Galaxy Z Flip6 F741, Sub Inner, Service Pack GH82-35022A</description>
     </product>
     <product>
-      <uid>381924</uid>
-      <name>Husa pentru Motorola Edge 70 Pro, Techsuit, CamShield, Roz Aurie</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-motorola-edge-70-pro-techsuit-camshield-roz-aurie</link>
-      <image>https://img.gsmnet.ro/600x600/products/243817/husa-pentru-motorola-edge-70-pro-techsuit-camshield-roz-aurie-1782724660789.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>381924</mpn>
-      <ean>5949419375109</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Motorola Edge 70 Pro, Techsuit, CamShield, Roz Aurie</description>
-    </product>
-    <product>
       <uid>381925</uid>
       <name>Husa pentru Motorola Edge 70 Pro, Techsuit, CamShield, Verde</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-motorola-edge-70-pro-techsuit-camshield-verde</link>
@@ -364192,23 +362441,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Motorola Edge 70 Pro, Techsuit, CamShield, Verde</description>
-    </product>
-    <product>
-      <uid>381926</uid>
-      <name>Husa pentru Motorola Edge 70 Pro, Techsuit, CamShield, Aurie</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-motorola-edge-70-pro-techsuit-camshield-aurie</link>
-      <image>https://img.gsmnet.ro/600x600/products/243818/husa-pentru-motorola-edge-70-pro-techsuit-camshield-aurie-178272466580.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>381926</mpn>
-      <ean>5949419375086</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Motorola Edge 70 Pro, Techsuit, CamShield, Aurie</description>
     </product>
     <product>
       <uid>381928</uid>
@@ -370450,23 +368682,6 @@
       <description>Husa pentru OnePlus Nord 6, Techsuit, Carbon, Albastra</description>
     </product>
     <product>
-      <uid>382605</uid>
-      <name>Husa pentru Samsung Galaxy S26 FE S741 / S25 FE, Techsuit, Carbon, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-s26-fe-s741-s25-fe-techsuit-carbon-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/244496/husa-pentru-samsung-galaxy-s26-fe-s25-fe-techsuit-carbon-neagra-1784155266176.jpg</image>
-      <price>12.39</price>
-      <price_with_vat>12.39</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>382605</mpn>
-      <ean>5949419378506</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy S26 FE S741 / S25 FE, Techsuit, Carbon, Neagra</description>
-    </product>
-    <product>
       <uid>382606</uid>
       <name>Husa pentru Samsung Galaxy S26 FE S741 / S25 FE, Techsuit, Carbon, Albastra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-s26-fe-s741-s25-fe-techsuit-carbon-albastra</link>
@@ -370754,23 +368969,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Adeziv Lichid Super Glue Relife RL-401, 20ml</description>
-    </product>
-    <product>
-      <uid>382637</uid>
-      <name>Display cu Touchscreen Samsung Galaxy Z Fold7 F966, Sub Inner, Service Pack GH82-37543A</name>
-      <link>https://www.gsmnet.ro/piese-componente-display-cu-touchscreen/display-cu-touchscreen-samsung-galaxy-z-fold7-f966-sub-inner-service-pack-gh82-37543a</link>
-      <image>https://img.gsmnet.ro/600x600/products/244528/display-cu-touchscreen-samsung-1-1794840143.jpg</image>
-      <price>820.87</price>
-      <price_with_vat>820.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Piese de schimb diverse pentru telefoane mobile</category>
-      <manufacturer>Samsung</manufacturer>
-      <mpn>GH82-37543B</mpn>
-      <ean>0660982758117</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Display cu Touchscreen Samsung Galaxy Z Fold7 F966, Sub Inner, Service Pack GH82-37543A</description>
     </product>
     <product>
       <uid>382642</uid>
@@ -371808,23 +370006,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Acumulator Motorola Edge 70 Max, SA71, Service Pack SB18F13386</description>
-    </product>
-    <product>
-      <uid>382829</uid>
-      <name>Handsfree Bluetooth JBL Tune 530BT, MultiPoint, A2DP, Albastru JBLT530BTBLU</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-casti-audio/handsfree-bluetooth-jbl-tune-530bt-multipoint-a2dp-albastru-jblt530btblu</link>
-      <image>https://img.gsmnet.ro/600x600/products/244720/handsfree-bluetooth-jbl-tune-1-1785249087.png</image>
-      <price>84.31</price>
-      <price_with_vat>84.31</price_with_vat>
-      <vat>24.00</vat>
-      <category>Căști audio</category>
-      <manufacturer>JBL</manufacturer>
-      <mpn>JBLT530BTBLU</mpn>
-      <ean>1200130029936</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Handsfree Bluetooth JBL Tune 530BT, MultiPoint, A2DP, Albastru JBLT530BTBLU</description>
     </product>
     <product>
       <uid>382830</uid>
@@ -373797,23 +371978,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Xiaomi 17T Pro, Techsuit, Magic Shield, Bleu</description>
-    </product>
-    <product>
-      <uid>383012</uid>
-      <name>Husa pentru Xiaomi 17T Pro, Techsuit, Magic Shield, Visinie</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-xiaomi-17t-pro-techsuit-magic-shield-visinie</link>
-      <image>https://img.gsmnet.ro/600x600/products/244903/husa-pentru-xiaomi-17t-pro-techsuit-magic-shield-visinie-1785147955670.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>383012</mpn>
-      <ean>5949419376533</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Xiaomi 17T Pro, Techsuit, Magic Shield, Visinie</description>
     </product>
     <product>
       <uid>383013</uid>
@@ -377692,23 +375856,6 @@
       <description>Incarcator Retea Cu Cablu USB-C Baseus Travel PicoGo AG11, 45W, 2 x Priza - 1 x USB-C - 2 x USB-A, Negru E0307F00</description>
     </product>
     <product>
-      <uid>383298</uid>
-      <name>Incarcator Retea UGREEN X526 (65058), 45W, 3A, 2 x USB-C, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-incarcatoare/incarcator-retea-ugreen-x526-65058-45w-3a-2-x-usb-c-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/245189/incarcator-retea-ugreen-x526-65058-45w-3a-2-x-usb-c-negru-1785143540289.jpg</image>
-      <price>34.71</price>
-      <price_with_vat>34.71</price_with_vat>
-      <vat>24.00</vat>
-      <category>Incarcatoare Telefoane</category>
-      <manufacturer>UGREEN</manufacturer>
-      <mpn>383298</mpn>
-      <ean>6941876260584</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Incarcator Retea UGREEN X526 (65058), 45W, 3A, 2 x USB-C, Negru</description>
-    </product>
-    <product>
       <uid>383300</uid>
       <name>Incarcator Retea Wireless Lisen 3in1, 15W, 1.67A, Alb YL0223110006</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-incarcatoare/incarcator-retea-wireless-lisen-3in1-15w-1-67a-alb-yl0223110006</link>
@@ -378200,23 +376347,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Suport Auto Magnetic Acefast D69, 4.7inch - 6.9inch, Negru</description>
-    </product>
-    <product>
-      <uid>383341</uid>
-      <name>Suport Auto Magnetic Acefast D70, 4.7inch - 6.9inch, Negru</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-suporturi-telefoane/suport-auto-magnetic-acefast-d70-4-7inch-6-9inch-negru</link>
-      <image>https://img.gsmnet.ro/600x600/products/245232/suport-auto-magnetic-acefast-d70-4-7inch-6-9inch-negru-1785143652981.jpg</image>
-      <price>29.75</price>
-      <price_with_vat>29.75</price_with_vat>
-      <vat>24.00</vat>
-      <category>Suporturi pentru telefoane mobile</category>
-      <manufacturer>Acefast</manufacturer>
-      <mpn>383341</mpn>
-      <ean>6974316287001</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Suport Auto Magnetic Acefast D70, 4.7inch - 6.9inch, Negru</description>
     </product>
     <product>
       <uid>383342</uid>
@@ -381908,23 +380038,6 @@
       <description>Cablu Date si Incarcare USB-C - USB-C Belkin Connect, 240W, 2m, Negru INZ004bt2MBK</description>
     </product>
     <product>
-      <uid>383601</uid>
-      <name>Hub USB-C Belkin Mini, 2 x USB-A 3.1 - 2 x USB-C, Negru F4U090btBLK</name>
-      <link>https://www.gsmnet.ro/accesorii-pc-laptop-hub-uri/hub-usb-c-belkin-mini-2-x-usb-a-3-1-2-x-usb-c-negru-f4u090btblk</link>
-      <image>https://img.gsmnet.ro/600x600/products/245492/hub-usb-c-belkin-mini-1-1786460019.jpg</image>
-      <price>94.23</price>
-      <price_with_vat>94.23</price_with_vat>
-      <vat>24.00</vat>
-      <category>Hub USB</category>
-      <manufacturer>Belkin</manufacturer>
-      <mpn>F4U090btBLK</mpn>
-      <ean>745883702756</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Hub USB-C Belkin Mini, 2 x USB-A 3.1 - 2 x USB-C, Negru F4U090btBLK</description>
-    </product>
-    <product>
       <uid>383604</uid>
       <name>Geanta Belkin B2B081-C00 pentru Laptop 11inch, Neagra B2B081-C00</name>
       <link>https://www.gsmnet.ro/accesorii-pc-laptop-protectie-organizare/geanta-belkin-b2b081-c00-pentru-laptop-11inch-neagra-b2b081-c00</link>
@@ -383096,23 +381209,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Spray Testare / Detectare Scurgeri de Gaz AG Termopasty, 400ml ART.AGT-133</description>
-    </product>
-    <product>
-      <uid>383700</uid>
-      <name>Placa cu Conector Incarcare - Audio - Microfon Samsung Galaxy A13 A137</name>
-      <link>https://www.gsmnet.ro/piese-componente-conectori-incarcare/placa-cu-conector-incarcare-audio-microfon-samsung-galaxy-a13-a137</link>
-      <image>https://img.gsmnet.ro/600x600/products/245591/placa-cu-conector-incarcare-1-1787570645.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Piese de schimb diverse pentru telefoane mobile</category>
-      <manufacturer>Aftermarket</manufacturer>
-      <mpn>383700</mpn>
-      <ean>0660982765962</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Placa cu Conector Incarcare - Audio - Microfon Samsung Galaxy A13 A137</description>
     </product>
     <product>
       <uid>383701</uid>
@@ -394231,23 +392327,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Google Pixel 11, Techsuit, HaloFrost II, Roz</description>
-    </product>
-    <product>
-      <uid>384768</uid>
-      <name>Husa MagSafe pentru Google Pixel 11, Techsuit, HaloFrost II, Verde</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-google-pixel-11-techsuit-halofrost-ii-verde</link>
-      <image>https://img.gsmnet.ro/600x600/products/246659/husa-magsafe-pentru-google-pixel-11-techsuit-halofrost-ii-verde-1788186566827.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>384768</mpn>
-      <ean>5949419384347</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Google Pixel 11, Techsuit, HaloFrost II, Verde</description>
     </product>
     <product>
       <uid>384769</uid>
@@ -406099,23 +404178,6 @@
       <description>Husa MagSafe pentru Apple iPhone 18 Pro / 17 Pro, Spigen, Ultra Hybrid, Visinie Transparenta ACS12335</description>
     </product>
     <product>
-      <uid>385621</uid>
-      <name>Husa MagSafe pentru Apple iPhone 18 Pro Max / 17 Pro Max, Spigen, Ultra Hybrid Optik S, Visinie Inchis ACS12510</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-18-pro-max-17-pro-max-spigen-ultra-hybrid-optik-s-visinie-inchis-acs12510</link>
-      <image>https://img.gsmnet.ro/600x600/products/247512/husa-magsafe-pentru-apple-7-1794212797.jpg</image>
-      <price>50.83</price>
-      <price_with_vat>50.83</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Spigen</manufacturer>
-      <mpn>ACS12510</mpn>
-      <ean>8800337256345</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Apple iPhone 18 Pro Max / 17 Pro Max, Spigen, Ultra Hybrid Optik S, Visinie Inchis ACS12510</description>
-    </product>
-    <product>
       <uid>385622</uid>
       <name>Husa MagSafe pentru Apple iPhone 18 Pro / 17 Pro, Spigen, Ultra Hybrid Optik S, Turcoaz Transparenta ACS12513</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-18-pro-17-pro-spigen-ultra-hybrid-optik-s-turcoaz-transparenta-acs12513</link>
@@ -406709,23 +404771,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Apple iPhone 18 Pro Max, Neagra MK954ZM/A</description>
-    </product>
-    <product>
-      <uid>385670</uid>
-      <name>Husa MagSafe pentru Apple iPhone 18 Pro, TechWoven, Visinie MKD24ZM/A</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-18-pro-techwoven-visinie-mkd24zm-a</link>
-      <image>https://img.gsmnet.ro/600x600/products/247561/husa-magsafe-pentru-apple-1-1790673476.jpg</image>
-      <price>143.83</price>
-      <price_with_vat>143.83</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Apple</manufacturer>
-      <mpn>MKD24ZM/A</mpn>
-      <ean>195951381558</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Apple iPhone 18 Pro, TechWoven, Visinie MKD24ZM/A</description>
     </product>
     <product>
       <uid>385671</uid>
@@ -419359,23 +417404,6 @@
       <description>Husa MagSafe pentru Apple iPhone 18 Pro / 17 Pro, Guess, Grained Round Strass Logo, Neagra</description>
     </product>
     <product>
-      <uid>386661</uid>
-      <name>Husa MagSafe pentru Apple iPhone 18 Pro / 17 Pro, Guess, Grained Round Strass Logo, Visinie</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-18-pro-17-pro-guess-grained-round-strass-logo-visinie</link>
-      <image>https://img.gsmnet.ro/600x600/products/248552/husa-magsafe-pentru-apple-iphone-18-pro-17-pro-guess-grained-round-strass-logo-visinie-1791208368338.jpg</image>
-      <price>52.07</price>
-      <price_with_vat>52.07</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Guess</manufacturer>
-      <mpn>386661</mpn>
-      <ean>3666339653866</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Apple iPhone 18 Pro / 17 Pro, Guess, Grained Round Strass Logo, Visinie</description>
-    </product>
-    <product>
       <uid>386662</uid>
       <name>Husa MagSafe pentru Apple iPhone 18 Pro / 17 Pro, Guess, Grained Triangle Logo, Bej</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-18-pro-17-pro-guess-grained-triangle-logo-bej</link>
@@ -422980,23 +421008,6 @@
       <description>Husa MagSafe pentru Xiaomi 17T Pro, Techsuit, Luxury Glitter, Bleu</description>
     </product>
     <product>
-      <uid>386904</uid>
-      <name>Husa MagSafe pentru Xiaomi 17T Pro, Techsuit, Luxury Glitter, Mov Deschis</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-xiaomi-17t-pro-techsuit-luxury-glitter-mov-deschis</link>
-      <image>https://img.gsmnet.ro/600x600/products/248795/husa-magsafe-pentru-xiaomi-17t-pro-techsuit-luxury-glitter-mov-deschis-1791209111852.jpg</image>
-      <price>17.35</price>
-      <price_with_vat>17.35</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>386904</mpn>
-      <ean>5949419388659</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Xiaomi 17T Pro, Techsuit, Luxury Glitter, Mov Deschis</description>
-    </product>
-    <product>
       <uid>386905</uid>
       <name>Husa MagSafe pentru Xiaomi 17T Pro, Techsuit, Luxury Glitter, Mov Inchis</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-xiaomi-17t-pro-techsuit-luxury-glitter-mov-inchis</link>
@@ -423694,23 +421705,6 @@
       <description>Husa pentru Apple iPhone 18 Pro / 17 Pro, Guess, Smooth Big Strass Logo, Neagra</description>
     </product>
     <product>
-      <uid>386949</uid>
-      <name>Husa pentru Apple iPhone 18 Pro / 17 Pro, Guess, Smooth Big Strass Logo, Visinie</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-18-pro-17-pro-guess-smooth-big-strass-logo-visinie</link>
-      <image>https://img.gsmnet.ro/600x600/products/248840/husa-pentru-apple-iphone-18-pro-17-pro-guess-smooth-big-strass-logo-visinie-1791209188880.jpg</image>
-      <price>52.07</price>
-      <price_with_vat>52.07</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Guess</manufacturer>
-      <mpn>386949</mpn>
-      <ean>3666339654344</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Apple iPhone 18 Pro / 17 Pro, Guess, Smooth Big Strass Logo, Visinie</description>
-    </product>
-    <product>
       <uid>386950</uid>
       <name>Husa pentru Apple iPhone 18 Pro / 17 Pro, Karl Lagerfeld, IML Big Signature Resin Logo and Metal Frame, Neagra</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-18-pro-17-pro-karl-lagerfeld-iml-big-signature-resin-logo-and-metal-frame-neagra</link>
@@ -423981,23 +421975,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa pentru Apple iPhone 18 Pro Max / 17 Pro Max, Guess, IML 4G Metal Script, Bleu</description>
-    </product>
-    <product>
-      <uid>386971</uid>
-      <name>Husa pentru Apple iPhone 18 Pro Max / 17 Pro Max, Guess, IML 4G Metal Script, Visinie</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-apple-iphone-18-pro-max-17-pro-max-guess-iml-4g-metal-script-visinie</link>
-      <image>https://img.gsmnet.ro/600x600/products/248862/husa-pentru-apple-iphone-18-pro-max-17-pro-max-guess-iml-4g-script-metal-visinie-1791209257905.jpg</image>
-      <price>49.59</price>
-      <price_with_vat>49.59</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Guess</manufacturer>
-      <mpn>386971</mpn>
-      <ean>3666339655792</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Apple iPhone 18 Pro Max / 17 Pro Max, Guess, IML 4G Metal Script, Visinie</description>
     </product>
     <product>
       <uid>386972</uid>
@@ -432721,23 +430698,6 @@
       <description>Husa MagSafe pentru Apple iPhone 18 Pro / 17 Pro, Guess, IML Flowers with Pearl Strap, Roz</description>
     </product>
     <product>
-      <uid>387580</uid>
-      <name>Husa MagSafe pentru Apple iPhone 18 Pro Max / 17 Pro Max, Guess, IML Flowers with Pearl Strap, Roz</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-18-pro-max-17-pro-max-guess-iml-flowers-with-pearl-strap-roz</link>
-      <image>https://img.gsmnet.ro/600x600/products/249471/husa-magsafe-pentru-apple-iphone-18-pro-max-17-pro-max-guess-iml-flowers-with-pearl-strap-roz-179198141954.jpg</image>
-      <price>49.59</price>
-      <price_with_vat>49.59</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Guess</manufacturer>
-      <mpn>387580</mpn>
-      <ean>3666339681234</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Apple iPhone 18 Pro Max / 17 Pro Max, Guess, IML Flowers with Pearl Strap, Roz</description>
-    </product>
-    <product>
       <uid>387581</uid>
       <name>Husa MagSafe pentru Apple iPhone 18 Pro / 17 Pro, Guess, IML Flowers with Pearl Strap, Verde</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-18-pro-17-pro-guess-iml-flowers-with-pearl-strap-verde</link>
@@ -433110,23 +431070,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Husa MagSafe pentru Apple iPhone 18 Pro Max / 17 Pro Max, Guess, 4G Strass Logo, Albastra</description>
-    </product>
-    <product>
-      <uid>387608</uid>
-      <name>Husa MagSafe pentru Apple iPhone 18 Pro Max / 17 Pro Max, Guess, 4G Strass Logo, Roz</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-magsafe-pentru-apple-iphone-18-pro-max-17-pro-max-guess-4g-strass-logo-roz</link>
-      <image>https://img.gsmnet.ro/600x600/products/249499/husa-magsafe-pentru-apple-iphone-18-pro-max-17-pro-max-guess-4g-strass-logo-roz-1791981505667.jpg</image>
-      <price>53.31</price>
-      <price_with_vat>53.31</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Guess</manufacturer>
-      <mpn>387608</mpn>
-      <ean>3666339682392</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa MagSafe pentru Apple iPhone 18 Pro Max / 17 Pro Max, Guess, 4G Strass Logo, Roz</description>
     </product>
     <product>
       <uid>387610</uid>
@@ -442207,23 +440150,6 @@
       <description>Folie de protectie Ecran Smart Protection Premium Classic pentru Xiaomi Poco F9 Pro, Plastic, Set 2 bucati</description>
     </product>
     <product>
-      <uid>388917</uid>
-      <name>Folie de protectie Ecran 3MK FlexibleGlass pentru Oppo Find X10 Pro Max, Sticla Flexibila, Full Glue</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-ecran-3mk-flexibleglass-pentru-oppo-find-x10-pro-max-sticla-flexibila-full-glue</link>
-      <image>https://img.gsmnet.ro/600x600/products/250808/folie-de-protectie-ecran-3mk-flexibleglass-pentru-oppo-find-x10-pro-max-sticla-flexibila-full-glue-1793365584942.jpg</image>
-      <price>19.83</price>
-      <price_with_vat>19.83</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>3MK</manufacturer>
-      <mpn>388917</mpn>
-      <ean>5903108798730</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Ecran 3MK FlexibleGlass pentru Oppo Find X10 Pro Max, Sticla Flexibila, Full Glue</description>
-    </product>
-    <product>
       <uid>388918</uid>
       <name>Folie de protectie Ecran Smart Protection Premium Classic pentru Xiaomi Poco F9 Ultra, Plastic, Set 2 bucati</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-ecran-smart-protection-premium-classic-pentru-xiaomi-poco-f9-ultra-plastic-set-2-bucati</link>
@@ -444366,23 +442292,6 @@
       <description>Memorie Externa USB-A Kodak K102, 128Gb EKMMD128GK102</description>
     </product>
     <product>
-      <uid>389074</uid>
-      <name>Husa pentru Samsung Galaxy A27 5G, OEM, Enviro Essential, Transparenta</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-samsung-galaxy-a27-5g-oem-enviro-essential-transparenta</link>
-      <image>https://img.gsmnet.ro/600x600/products/250965/husa-pentru-samsung-galaxy-1-1793967751.jpg</image>
-      <price>16.11</price>
-      <price_with_vat>16.11</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>OEM</manufacturer>
-      <mpn>389074</mpn>
-      <ean>5904643076550</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Samsung Galaxy A27 5G, OEM, Enviro Essential, Transparenta</description>
-    </product>
-    <product>
       <uid>389075</uid>
       <name>Incarcator Retea Cu Cablu Lightning Sendem OG30, 10W, 2.1A, 1 x USB-A, Alb</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-incarcatoare/incarcator-retea-cu-cablu-lightning-sendem-og30-10w-2-1a-1-x-usb-a-alb</link>
@@ -445316,23 +443225,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Folie de protectie Ecran Privacy DUX DUCIS pentru Samsung Galaxy S26 Plus S947, Sticla Securizata, Full Glue, 2.5D</description>
-    </product>
-    <product>
-      <uid>389171</uid>
-      <name>Folie de protectie Ecran DUX DUCIS HD pentru Apple iPhone 18 Pro Max / 17 Pro Max, Sticla Securizata, Full Glue, 2.5D, Neagra</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-folii-protectie/folie-de-protectie-ecran-dux-ducis-hd-pentru-apple-iphone-18-pro-max-17-pro-max-sticla-securizata-full-glue-2-5d-neagra</link>
-      <image>https://img.gsmnet.ro/600x600/products/251062/folie-de-protectie-ecran-dux-ducis-hd-pentru-apple-iphone-18-pro-max-17-pro-max-sticla-securizata-full-glue-2-5d-neagra-1794221760590.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Folii protectie telefoane</category>
-      <manufacturer>DUX DUCIS</manufacturer>
-      <mpn>389171</mpn>
-      <ean>6980053733800</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Folie de protectie Ecran DUX DUCIS HD pentru Apple iPhone 18 Pro Max / 17 Pro Max, Sticla Securizata, Full Glue, 2.5D, Neagra</description>
     </product>
     <product>
       <uid>389172</uid>
@@ -448412,23 +446304,6 @@
       <description>Husa MagSafe pentru Oppo A7 Pro Max, Techsuit, PureFrost, Neagra Satinata</description>
     </product>
     <product>
-      <uid>389396</uid>
-      <name>Husa pentru Xiaomi Redmi Note 17 Pro, Techsuit, Magic Shield, Verde</name>
-      <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-xiaomi-redmi-note-17-pro-techsuit-magic-shield-verde</link>
-      <image>https://img.gsmnet.ro/600x600/products/251287/husa-pentru-xiaomi-redmi-note-17-pro-techsuit-magic-shield-verde-1794493121736.jpg</image>
-      <price>14.87</price>
-      <price_with_vat>14.87</price_with_vat>
-      <vat>24.00</vat>
-      <category>Huse Telefoane</category>
-      <manufacturer>Techsuit</manufacturer>
-      <mpn>389396</mpn>
-      <ean>5949419391666</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Husa pentru Xiaomi Redmi Note 17 Pro, Techsuit, Magic Shield, Verde</description>
-    </product>
-    <product>
       <uid>389398</uid>
       <name>Husa pentru Xiaomi Redmi Note 17 Pro, Techsuit, Magic Shield, Bleu</name>
       <link>https://www.gsmnet.ro/accesorii-telefoane-tablete-huse/husa-pentru-xiaomi-redmi-note-17-pro-techsuit-magic-shield-bleu</link>
@@ -448699,23 +446574,6 @@
       <instock>Y</instock>
       <quantity>5</quantity>
       <description>Adaptor Carplay / Android Auto Wireless Ottocast U2Air Neo pentru Apple iPhone / Android Series CA580-T4</description>
-    </product>
-    <product>
-      <uid>389441</uid>
-      <name>Handsfree Bluetooth OnePlus Buds Pro 4, TWS, ANC, MultiPoint, Alb</name>
-      <link>https://www.gsmnet.ro/wearables-audio-inclusiv-tws/handsfree-bluetooth-oneplus-buds-pro-4-tws-anc-multipoint-alb</link>
-      <image>https://img.gsmnet.ro/600x600/products/251332/handsfree-bluetooth-oneplus-buds-1-1795529242.jpg</image>
-      <price>337.27</price>
-      <price_with_vat>337.27</price_with_vat>
-      <vat>24.00</vat>
-      <category>Casti Bluetooth Handsfree</category>
-      <manufacturer>OnePlus</manufacturer>
-      <mpn>389441</mpn>
-      <ean>6921815632351</ean>
-      <availability>In stock</availability>
-      <instock>Y</instock>
-      <quantity>5</quantity>
-      <description>Handsfree Bluetooth OnePlus Buds Pro 4, TWS, ANC, MultiPoint, Alb</description>
     </product>
     <product>
       <uid>389442</uid>
